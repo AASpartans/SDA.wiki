@@ -3,8 +3,8 @@
 <summary>Click to read a few words of wisdom and sensible warnings.</summary>
 
 * [Welcome Message](https://github.com/Superalgos/DesktopApp/wiki)
-* [Setting the right expectations](https://github.com/Superalgos/DesktopApp/wiki/Setting-the-Right-Expectations)
-* [Motivation](https://github.com/Superalgos/DesktopApp/wiki/Motivation)
+* [Setting the right expectations](/Setting-the-Right-Expectations)
+* [Motivation](Motivation)
 * [System requirements](https://github.com/Superalgos/DesktopApp/wiki/System-Requirements)
 </details>
 
