@@ -2,10 +2,10 @@
 <details>
 <summary>Click to read a few words of wisdom and sensible warnings.</summary>
 
-* [Welcome Message](https://github.com/Superalgos/DesktopApp/wiki)
-* [Setting the right expectations](/Setting-the-Right-Expectations)
+* [Welcome Message](Home)
+* [Setting the right expectations](Setting-the-Right-Expectations)
 * [Motivation](Motivation)
-* [System requirements](https://github.com/Superalgos/DesktopApp/wiki/System-Requirements)
+* [System requirements](System-Requirements)
 </details>
 
 # Basic Use
@@ -15,15 +15,15 @@
 
 ### Getting Started
 
-* [Downloads and initial setup](https://github.com/Superalgos/DesktopApp/wiki/Downloads-and-Initial-Setup)
-* [Running the app](https://github.com/Superalgos/DesktopApp/wiki/Running-the-App)
-* [Quick overview](https://github.com/Superalgos/DesktopApp/wiki/Quick-Overview)
+* [Downloads and initial setup](Downloads-and-Initial-Setup)
+* [Running the app](Running-the-App)
+* [Quick overview](Quick-Overview)
 
 ### Test & Trade Live
 
-* [Running your first backtest](https://github.com/Superalgos/DesktopApp/wiki/Running-Your-First-Backtest)
+* [Running your first backtest](Running-Your-First-Backtest)
 * [Trade Live with an Existing Strategy]
-* [Next Levels](https://github.com/Superalgos/DesktopApp/wiki/Next-Levels)
+* [Next Levels](Next-Levels)
 </details>
 
 # Power Use
@@ -33,58 +33,58 @@
 
 ### Charts
 
-* [Overview](https://github.com/Superalgos/DesktopApp/wiki/Charts-Overview)
-* [Layers panel](https://github.com/Superalgos/DesktopApp/wiki/Layers-Panel)
-* [Main elements](https://github.com/Superalgos/DesktopApp/wiki/Main-Elements)
-* [Navigation](https://github.com/Superalgos/DesktopApp/wiki/Navigation)
-* [Floating panels](https://github.com/Superalgos/DesktopApp/wiki/Floating-Panels)
-* [Layers](https://github.com/Superalgos/DesktopApp/wiki/Layers)
+* [Overview](Charts-Overview)
+* [Layers panel](Layers-Panel)
+* [Main elements](Main-Elements)
+* [Navigation](Navigation)
+* [Floating panels](Floating-Panels)
+* [Layers](Layers)
 
 ### Designer
 
-* [Overview](https://github.com/Superalgos/DesktopApp/wiki/Designer-Overview)
-* [Interface](https://github.com/Superalgos/DesktopApp/wiki/Interface)
+* [Overview](Designer-Overview)
+* [Interface](Interface)
 
 ### Trading System
-* [Overview](https://github.com/Superalgos/DesktopApp/wiki/Trading-System-Overview)
-* [Working with strategies](https://github.com/Superalgos/DesktopApp/wiki/Working-with-Strategies)
-* [Available variables](https://github.com/Superalgos/DesktopApp/wiki/Available-Variables)
-* [Conditions and formulas with data from different time periods](https://github.com/Superalgos/DesktopApp/wiki/Conditions-and-Formulas-with-Data-from-Different-Time-Periods)
+* [Overview](Trading-System-Overview)
+* [Working with strategies](Working-with-Strategies)
+* [Available variables](Available-Variables)
+* [Conditions and formulas with data from different time periods](Conditions-and-Formulas-with-Data-from-Different-Time-Periods)
 
 ### Network
 
-* [Overview](https://github.com/Superalgos/DesktopApp/wiki/Network-Overview)
-* [Managing processes](https://github.com/Superalgos/DesktopApp/wiki/Managing-Processes)
+* [Overview](Network-Overview)
+* [Managing processes](Managing-Processes)
 
 ### Testing & Simulations
 
-* [Overview](https://github.com/Superalgos/DesktopApp/wiki/Testing-Overview)
-* [Parameters](https://github.com/Superalgos/DesktopApp/wiki/Parameters)
-* [Simulation layers](https://github.com/Superalgos/DesktopApp/wiki/Simulation-Layers)
-* [Advanced backtesting](https://github.com/Superalgos/DesktopApp/wiki/Advanced-Backtesting)
+* [Overview](Testing-Overview)
+* [Parameters](Parameters)
+* [Simulation layers](Simulation-Layers)
+* [Advanced backtesting](Advanced-Backtesting)
 
 ### Forward Testing & Live Trading
 
-* [Overview](https://github.com/Superalgos/DesktopApp/wiki/Live-Trading-Overview)
-* [Getting ready to trade live](https://github.com/Superalgos/DesktopApp/wiki/Getting-Ready-to-Trade-Live)
-* [Live trading process](https://github.com/Superalgos/DesktopApp/wiki/Live-Trading-Process)
-* [Live trading history layer](https://github.com/Superalgos/DesktopApp/wiki/Live-Trading-History-Layer)
-* [Execution limitations](https://github.com/Superalgos/DesktopApp/wiki/Execution-Limitations)
-* [Multiple forward-testing or live-trading sessions within the same definition](https://github.com/Superalgos/DesktopApp/wiki/Multiple-Forward-Testing-or-Live-Trading-Sessions-within-the-Same-Definition)
-* [Poloniex API keys](https://github.com/Superalgos/DesktopApp/wiki/Poloniex-API-Keys)
+* [Overview](Live-Trading-Overview)
+* [Getting ready to trade live](Getting-Ready-to-Trade-Live)
+* [Live trading process](Live-Trading-Process)
+* [Live trading history layer](Live-Trading-History-Layer)
+* [Execution limitations](Execution-Limitations)
+* [Multiple forward-testing or live-trading sessions within the same definition](Multiple-Forward-Testing-or-Live-Trading-Sessions-within-the-Same-Definition)
+* [Poloniex API keys](Poloniex-API-Keys)
 
 ### Advanced Use
 
-* [Working with multiple definitions](https://github.com/Superalgos/DesktopApp/wiki/Working-with-Multiple-Definitions)
-* [Telegram announcements](https://github.com/Superalgos/DesktopApp/wiki/Telegram-Announcements)
+* [Working with multiple definitions](Working-with-Multiple-Definitions)
+* [Telegram announcements](Telegram-Announcements)
 
 ### Troubleshooting
 
-* [Upgrading your existing installation](https://github.com/Superalgos/DesktopApp/wiki/Upgrading-Your-Existing-Installation)
-* [My system gets slow](https://github.com/Superalgos/DesktopApp/wiki/My-System-Gets-Slow)
-* [On-screen errors and warnings](https://github.com/Superalgos/DesktopApp/wiki/On-Screen-Errors-and-Warnings)
-* [Market data / indicators seem to be outdated](https://github.com/Superalgos/DesktopApp/wiki/Market-Data-or-Indicators-Seem-to-be-Outdated)
-* [Reporting bugs](https://github.com/Superalgos/DesktopApp/wiki/Reporting-Bugs)
+* [Upgrading your existing installation](Upgrading-Your-Existing-Installation)
+* [My system gets slow](My-System-Gets-Slow)
+* [On-screen errors and warnings](On-Screen-Errors-and-Warnings)
+* [Market data / indicators seem to be outdated](Market-Data-or-Indicators-Seem-to-be-Outdated)
+* [Reporting bugs](Reporting-Bugs)
 </details>
 
 # Mastering Data
@@ -93,15 +93,15 @@ Learn how to build indicators and produce added-value data sets, the key to incr
 
 ### Theoretical Framework
 
-* [Overview](https://github.com/Superalgos/DesktopApp/wiki/Mastering-Data-Overview)
-* [How algorithms work](https://github.com/Superalgos/DesktopApp/wiki/How-Algorithms-Work)
-* [Outputs](https://github.com/Superalgos/DesktopApp/wiki/Outputs)
-* [Dependencies](https://github.com/Superalgos/DesktopApp/wiki/Dependencies)
-* [Logs](https://github.com/Superalgos/DesktopApp/wiki/Logs)
+* [Overview](Mastering-Data-Overview)
+* [How algorithms work](How-Algorithms-Work)
+* [Outputs](Outputs)
+* [Dependencies](Dependencies)
+* [Logs](Logs)
 
 
 ### Building Data Sets
 
-* [Anatomy of an indicator](https://github.com/Superalgos/DesktopApp/wiki/Anatomy-of-an-Indicator)
+* [Anatomy of an indicator](Anatomy-of-an-Indicator)
 ___
 [<kbd>BACK TO TOP &#8593;</kbd>](#)
