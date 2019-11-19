@@ -1,17 +1,15 @@
 # Before You Begin
-<details>
-<summary>Click to read a few words of wisdom and sensible warnings.</summary>
+
+Read a few words of wisdom and sensible warnings.
 
 * [Welcome Message](Home)
 * [Setting the right expectations](Setting-the-Right-Expectations)
 * [Motivation](Motivation)
 * [System requirements](System-Requirements)
-</details>
 
 # Basic Use
 
-<details>
-<summary>Click to learn the basic operation and how to start trading live with existing strategies.</summary>
+Learn the basic operation and how to start trading live with existing strategies.
 
 ### Getting Started
 
@@ -24,12 +22,10 @@
 * [Running your first backtest](Running-Your-First-Backtest)
 * [Trade Live with an Existing Strategy]
 * [Next Levels](Next-Levels)
-</details>
 
 # Power Use
 
-<details>
-<summary>Click to learn how to build your own strategies or improve existing ones.</summary>
+Learn how to build your own strategies or improve existing ones.
 
 ### Charts
 
@@ -102,6 +98,9 @@ Learn how to build indicators and produce added-value data sets, the key to incr
 
 ### Building Data Sets
 
+* [Input-to-output cycle](Input-to-Output-Cycle.md)
 * [Anatomy of an indicator](Anatomy-of-an-Indicator)
+  * [Process definition](Process-Definition)
+  * [Product definition](Product-Definition)
 ___
 [<kbd>BACK TO TOP &#8593;</kbd>](#)
