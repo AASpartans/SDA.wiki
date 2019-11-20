@@ -1,11 +1,8 @@
-# Before You Begin
+<details><summary><b>Not sure if this is the right app for you? Click to learn what to expect before you install.</b></summary>
 
-Read a few words of wisdom and sensible warnings.
-
-* [Welcome Message](Home)
-* [Setting the right expectations](Setting-the-Right-Expectations)
-* [Motivation](Motivation)
+* [What to expect](What-to-Expect)
 * [System requirements](System-Requirements)
+</details>
 
 # Basic Use
 

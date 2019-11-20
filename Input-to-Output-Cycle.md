@@ -1,6 +1,6 @@
 Indicators use data sets produced by sensors or by other indicators as input. That is, they read an existing data set, perform calculations over the input data, and store a desired output—hopefully, a value-added product.
 
-Let's review the mechanics of the cycle that turns an input into an output, as that is—in essense—what building a new indicator or creating new data sets entail.
+Let's review the mechanics of the cycle that turns an input into an output, as that is—in essense—what building a new indicator or creating new data sets entails.
 
 ## Input
 
