@@ -12,9 +12,9 @@ But first, let's take a look at the image below, showing a piece of configuratio
 
 ```js
 {
-    "codeName": "Bollinger-Standard-Channels",
-    "singularVariableName": "bollingerStandardChannel",
-    "pluralVariableName": "bollingerStandardChannels"
+  "codeName": "Bollinger-Standard-Channels",
+  "singularVariableName": "bollingerStandardChannel",
+  "pluralVariableName": "bollingerStandardChannels"
 }
 ```
 
@@ -41,14 +41,14 @@ Record properties have an internal configuration:
 ```js
 {
   "codeName": "begin",
-  "isNumeric": true,
+  "isString": false,
   "isCalculated": true
 }
 ```
 
 * ```codeName``` is the name of the record as it is used in the bot's code. Most record definitions will have a *begin* date and an *end* date. 
 
-* ```isNumeric``` determines if the field is numeric or not. Dates are stored in the *epoch* format, which is numeric. The reason why this configuration is important is because fields which are not numeric need to be stored between "double quotes".
+* ```isString``` determines if the field is a text string or if, in turn, is a numeric field. Dates are stored in the *epoch* format, which is numeric. The reason why this configuration is important is because fields which are strings need to be stored between "double quotes".
 
 * ```isCalculated``` determines if the field is stored in the data set or if, instead, is calculated at a later stage, as explained in the *input to output cycle* earlier. A value *true* means that the record is not stored. In  the case ```isCaculated``` is not defined in the configuration, it is assumed to be false.
 

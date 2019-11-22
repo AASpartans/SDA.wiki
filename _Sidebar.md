@@ -99,5 +99,6 @@ Learn how to build indicators and produce added-value data sets, the key to incr
 * [Anatomy of an indicator](Anatomy-of-an-Indicator)
   * [Process definition](Process-Definition)
   * [Product definition](Product-Definition)
+* [Building a new indicator](Building-a-New-Indicator)
 ___
 [<kbd>BACK TO TOP &#8593;</kbd>](#)
