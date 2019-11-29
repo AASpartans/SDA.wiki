@@ -80,13 +80,13 @@ Within the indicator, select *Add Process Definition*, label it as *Multi-Period
 }
 ```
   
-Within the *Process Definition*, select *Add Missing Items*. Activate the *rotational symetry* option in each of the item's menu so that they get in order of precedence around the *Process Definition* element.
+Within the *Process Definition*, select *Add Missing Items*.
 
 Go to the *Process Output* element recently added and select *Add Output Dataset*. The process will have one single output as the indicator has a single product.
 
 Go to the *Process Dependencies* element and add two *Status Dependencies*.
 
-Link the first *Status Dependecy* to the *Status Report* of the *Process Definition*, and edit its code as follows:
+Link the first *Status Dependecy* to the *Status Report* of the *Process Definition*, lbel it *Self*, and edit its code as follows:
 
 ```js
 {
@@ -94,7 +94,9 @@ Link the first *Status Dependecy* to the *Status Report* of the *Process Definit
 }
 ```
 
-Link the second *Status Dependency* to the *Status Report* of team Masters' Olivia's *Multi-Period-Market* *Process Definition*, and edit its code as follows:
+> **NOTE:** It is good practice to use the label on top of elements, in particular of those that are linked to other elements, to describe precisely such relationships, as they may not be obvious when the element they link to is hidden. This makes relationships easier to track, and data becomes more usable in general.
+
+Link the second *Status Dependency* to the *Status Report* of team Masters' Olivia's *Multi-Period-Market* *Process Definition*, label it as *Ending: Olivia*, and edit its code as follows:
 
 ```js
 {
@@ -102,9 +104,11 @@ Link the second *Status Dependency* to the *Status Report* of team Masters' Oliv
 }
 ```
 
-Go back to the *Process Dependencies* and select *Add Data Dependency*. Link this dependency to Olivia's *Multi-Period-Market* *Dataset Definition* of the Candles *Product Definition*.
+Go back to the *Process Dependencies*, select *Add Data Dependency*, labelling the element as *Olivia Candles*. Link this dependency to Olivia's *Multi-Period-Market* *Dataset Definition* of the Candles *Product Definition*.
 
-Go to the *Execution Started Event* and link it to Olivia's *Multi-Period-Market* *Process Definition* *Execution Finished Event*.
+Go to the *Execution Started Event*, label it as *Olivia* and link it to Olivia's *Multi-Period-Market* *Process Definition* *Execution Finished Event*.
+
+> **NOTE:** Notice how the label may be more or less descriptive depending on what element you are dealing with. For instance, we named the *Data Dependency* as *Olivia Candles*, because such a dependency may be linked to any of Olivia's products. However, we named the *Execution Started Event* simply *Olivia*, because such event will most likely be linked to the matching type of process (in this case *Multi-Period-Market*).
 
 With this, the Multi-Period-Market process is defined.
 
@@ -160,7 +164,7 @@ Go to the *Process Output* element recently added and select *Add Output Dataset
 
 Go to the *Process Dependencies* element and add three *Status Dependencies*.
 
-Link the first *Status Dependecy* to the *Status Report* of the *Process Definition*, and edit its code as follows:
+Link the first *Status Dependecy* to the *Status Report* of the *Process Definition*, label it as *Self*, and edit its code as follows:
 
 ```js
 {
@@ -168,7 +172,7 @@ Link the first *Status Dependecy* to the *Status Report* of the *Process Definit
 }
 ```
 
-Link the second *Status Dependency* to the *Status Report* of team Masters' Olivia's *Multi-Period-Daily* *Process Definition*, and edit its code as follows:
+Link the second *Status Dependency* to the *Status Report* of team Masters' Olivia's *Multi-Period-Daily* *Process Definition*, label is as *Ending: Olivia*, and edit its code as follows:
 
 ```js
 {
@@ -176,7 +180,7 @@ Link the second *Status Dependency* to the *Status Report* of team Masters' Oliv
 }
 ```
 
-Link the third *Status Dependency* to the *Status Report* of team Masters' Charly's *Historic-Trades* *Process Definition*, and edit its code as follows:
+Link the third *Status Dependency* to the *Status Report* of team Masters' Charly's *Historic-Trades* *Process Definition*, label it as *Starting: Charly Historic Trades*, and edit its code as follows:
 
 ```js
 {
@@ -184,27 +188,31 @@ Link the third *Status Dependency* to the *Status Report* of team Masters' Charl
 }
 ```
 
-Go back to the *Process Dependencies* and select *Add Data Dependency*. Link this dependency to Olivia's *Multi-Period-Daily* *Dataset Definition* of the Candles *Product Definition*.
+Go back to the *Process Dependencies* and select *Add Data Dependency*, labelling it *Olivia Candles*. Link this dependency to Olivia's *Multi-Period-Daily* *Dataset Definition* of the Candles *Product Definition*.
 
-Go to the *Execution Started Event* and link it to Olivia's *Multi-Period-Market* *Process Definition* *Execution Finished Event*.
+Go to the *Execution Started Event*, label it *Olivia*, and link it to Olivia's *Multi-Period-Market* *Process Definition* *Execution Finished Event*.
 
 That's it! *Multi-Period-Daily* *Process Definition* is done.
 
 ## Product Definition
 
-Go back to the indicator's menu and select *Add Product Definition*, name it Standard SMAs and edit its configuration as follows:
+Go back to the indicator's menu and select *Add Product Definition*, label it as *Popular SMAs* and edit its configuration as follows:
 
 ```js
 {
-  "codeName": "Standard-SMAs",
-  "singularVariableName": "sma",
-  "pluralVariableName": "smas"
+  "codeName": "Popular-SMAs",
+  "singularVariableName": "popularSMA",
+  "pluralVariableName": "popularSMAs"
 }
 ```
 
 Go to the *Product Definition* and select *Add Record Definition*, and continue to add 6 *Record Properties*.
 
-We will name each of the *Record Properties* and set their configurations as follows:
+| | |
+| :-------: | :--- |
+| ![menu-tensor-fixed-angles](https://user-images.githubusercontent.com/13994516/63041062-3fd1e380-bec7-11e9-814f-e8cabc90fd12.png) | **NOTE:** Make sure the resulting *Record Properties* have the *rotational symmetry* activated in the menu, as the order of these *Record Properties* determine the order of the fields in the resulting *record*. **TIP:** Activate the rotational symmetry on the *Record Definition* before creating the *Record Properties* so that they inherit the rotational symmetry upon creation.  |
+
+We will label each of the *Record Properties* and set their configurations as follows:
 
 **Begin**
 ```js
@@ -254,16 +262,16 @@ We will name each of the *Record Properties* and set their configurations as fol
 }
 ```
 
-Go to each of the *Record Properties* starting with *SMA* (leave out Begin and End) and add a formula. You will assign the corresponding variable to each of them: ```record.current.begin```, ```record.current.end```, ```variable.sma20```, ```variable.sma50```, ```variable.sma100```, ```variable.sma200```.
+Go to each of the *Record Properties* and add a formula. You will assign the corresponding variable to each of them: ```record.current.begin```, ```record.current.end```, ```variable.sma20```, ```variable.sma50```, ```variable.sma100```, ```variable.sma200```.
 
-Go to the *Product Definition* and add two *Dataset Definitions*. Name the first one *Multi-Period-Market* and configure it as follows:
+Go to the *Product Definition* and add two *Dataset Definitions*. Label the first one *Multi-Period-Market* and configure it as follows:
 
 ```js
 {
   "codeName": "Multi-Period-Market",
   "type": "Market Files",
   "validPeriods": [ "24-hs", "12-hs", "08-hs", "06-hs", "04-hs", "03-hs", "02-hs", "01-hs" ],
-  "filePath": "Sparta/SMA.1.0/AACloud.1.1/@Exchange/dataSet.V1/Output/Standard-SMAs/Multi-Period-Market/@Period",
+  "filePath": "Sparta/SMA.1.0/AACloud.1.1/@Exchange/dataSet.V1/Output/Popular-SMAs/Multi-Period-Market/@Period",
   "fileName": "@AssetA_@AssetB.json"
 }
 ```
@@ -275,10 +283,10 @@ Name the second one *Multi-Period-Daily* and use the following configuration:
   "codeName": "Multi-Period-Daily",
   "type": "Daily Files",
   "validPeriods": [ "45-min", "40-min", "30-min", "20-min", "15-min", "10-min", "05-min", "04-min", "03-min", "02-min", "01-min" ],
-  "filePath": "Sparta/SMA.1.0/AACloud.1.1/@Exchange/dataSet.V1/Output/Bollinger-Channels/Multi-Period-Daily/@Period/@Year/@Month/@Day",
+  "filePath": "Sparta/SMA.1.0/AACloud.1.1/@Exchange/dataSet.V1/Output/Popular-SMAs/Multi-Period-Daily/@Period/@Year/@Month/@Day",
   "fileName": "@AssetA_@AssetB.json",
   "dataRange": {
-    "filePath": "AAMasters/AAPaula.1.0/AACloud.1.1/@Exchange/dataSet.V1/Output/Standard-SMAs/Multi-Period-Daily",
+    "filePath": "Sparta/SMA.1.0/AACloud.1.1/@Exchange/dataSet.V1/Output/Popular-SMAs/Multi-Period-Daily",
     "fileName": "Data.Range.@AssetA_@AssetB.json"
   }
 }
