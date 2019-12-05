@@ -6,7 +6,7 @@
 
 # Basic Use
 
-Learn the basic operation and how to start trading live with existing strategies.
+Learn the basic operation and how to start trading live with open-source strategies.
 
 ### Getting Started
 
@@ -17,8 +17,9 @@ Learn the basic operation and how to start trading live with existing strategies
 ### Test & Trade Live
 
 * [Running your first backtest](Running-Your-First-Backtest)
-* [Trade Live with an Existing Strategy]
-* [Next Levels](Next-Levels)
+* [Update datasets before trading live](Update-Datasets-Before-Trading-Live)
+* [Trade live with an open-source strategy](Trade-Live-With-an-Open-Source-Strategy)
+* [What's next?](What's-Next)
 
 # Power Use
 
@@ -27,22 +28,25 @@ Learn how to build your own strategies or improve existing ones.
 ### Charts
 
 * [Overview](Charts-Overview)
-* [Layers panel](Layers-Panel)
-* [Main elements](Main-Elements)
-* [Navigation](Navigation)
-* [Floating panels](Floating-Panels)
+* [Interface](Charts-Interface)
 * [Layers](Layers)
 
 ### Designer
 
 * [Overview](Designer-Overview)
-* [Interface](Interface)
+* [Interface](Designer-Interface)
 
 ### Trading System
 * [Overview](Trading-System-Overview)
 * [Working with strategies](Working-with-Strategies)
-* [Available variables](Available-Variables)
-* [Conditions and formulas with data from different time periods](Conditions-and-Formulas-with-Data-from-Different-Time-Periods)
+* [Starting a strategy from scratch](Starting-a-trategy-from-Scratch)
+
+### Writing Conditions & Formulas
+
+* [Syntax overview](Syntax-Overview)
+* [Internal variables](Internal-Variables)
+* [Indicators included in the data release](Indicators-Included-in-the-Data-Release)
+* [Indicators not included in the data release](Indicators-Not-Included-in-the-Data-Release)
 
 ### Network
 
@@ -60,10 +64,9 @@ Learn how to build your own strategies or improve existing ones.
 
 * [Overview](Live-Trading-Overview)
 * [Getting ready to trade live](Getting-Ready-to-Trade-Live)
-* [Live trading process](Live-Trading-Process)
 * [Live trading history layer](Live-Trading-History-Layer)
 * [Execution limitations](Execution-Limitations)
-* [Multiple forward-testing or live-trading sessions within the same definition](Multiple-Forward-Testing-or-Live-Trading-Sessions-within-the-Same-Definition)
+* [Multiple forward-testing or live-trading sessions](Multiple-Forward-Testing-or-Live-Trading-Sessions)
 * [Poloniex API keys](Poloniex-API-Keys)
 
 ### Advanced Use
@@ -84,16 +87,16 @@ Learn how to build your own strategies or improve existing ones.
 
 Learn how to build indicators and produce added-value data sets, the key to increasing your *intelligence*.
 
-### Theoretical Framework
+### Conceptual Framework & Architecture
 
 * [Overview](Mastering-Data-Overview)
-* [How algorithms work](How-Algorithms-Work)
+* [About algorithms](About-Algorithms)
 * [Outputs](Outputs)
 * [Dependencies](Dependencies)
 * [Logs](Logs)
 
 
-### Building Data Sets
+### Processing Information
 
 * [Input-to-output cycle](Input-to-Output-Cycle.md)
 * [Anatomy of an indicator](Anatomy-of-an-Indicator)

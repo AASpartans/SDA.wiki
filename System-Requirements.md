@@ -1,6 +1,8 @@
 The Superalgos Desktop App is a web app, therefore, it is cross-platform. The team is testing mostly on Windows systems, but there are users on Mac and Linux systems as well.
 
-The minimum hardware setup recommended for actively using the app, designing strategies and interacting with the charts is 8 GB of RAM and a dual-core processor at 2.4 GHz. 
+The hardware setup recommended for actively using the app, designing strategies and interacting with the charts is 4 GB of RAM and a dual-core processor at 2.4 GHz. 
+
+> **NOTE:** The above is a broad reference to the total RAM and processing power of the machine, not the specific requirements of the app.
 
 **Processing power is the key for comfortable operation.**
 

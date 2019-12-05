@@ -4,9 +4,9 @@ Let's review the mechanics of the cycle that turns an input into an output, as t
 
 ## Input
 
-### 1. Loading Data
+### 1. Loading Arrays
 
-As explained earlier, indicators store information in arrays of data fields constituting records, in a plain text format. This is highly appropriate for storing data with the minimum possible weight.
+As explained earlier, indicators store information in arrays of data fields constituting records, in a plain text file. This is highly appropriate for storing data with the minimum possible weight.
 
 For example, a typical record in the Multi-Period-Market Bollinger Bands data set looks like this:
 
@@ -17,17 +17,17 @@ For example, a typical record in the Multi-Period-Market Bollinger Bands data se
 That is what the app will encounter at the time of reading a typical data set.
 
 
-### 2. Conversion to JSON Format
+### 2. Conversion to Objects with Named Properties
 
-To make data usable within computer code, the app turns records into the JSON structure. At the same time, to make data usable for humans, it maps the content of each record with concepts that describe the data. Put in other words, the app labels each field so that the user doesn't need to know or remember what each data field represents.
+To make data usable for humans, it maps the content of each record with concepts that describe the data. Put in other words, the app labels each field so that the user doesn't need to know or remember what each data field represents, and stores the data a JSON objetcs in memory.
 
 This is what a record in JSON format may look like:
 
 ```
-PENDING
+PENDING: I NEED AN EXAMPLE OF THIS.
 ```
 
-### 3. Calculation of Properties
+### 3. Calculation of Not-Stored Properties
 
 When an indicator stores data in the minimized array format discussed earlier, it may chose not to save information that is easily calculable.
 
@@ -53,7 +53,7 @@ Once all new desired properties are calculated, a somewhat reverse process is st
 
 ### 5. Writting the Output
 
-The final stage is turning the JSON-formatted records back into a minimized array-form and storing it in the corresponding type of file.
+The final stage is turning the Objects-formatted records back into a minimized array-form and storing it in the corresponding type of data set.
 
 
 

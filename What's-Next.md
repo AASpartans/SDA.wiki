@@ -5,11 +5,11 @@ We don't think of intelligence as the outcome of a good trading strategy. Instea
 * strategies;
 * raw market data sets (trades, orders, etc.);
 * elaborate data sets (indicators, studies, etc.);
-* infrastructure (trading engine, proceses, workflows, etc.).
+* infrastructure (trading bot, processes, workflows, etc.).
 
 You've gone through the very basic operation of the app the allows you to use existing strategies.
 
-The rest of this wiki covers the power use of the app, which involves modifying existing strategies and building your own, going through a thorough testing process and trading live.
+The rest of this User Manual covers the power use of the app, which involves modifying existing strategies and building your own, going through a thorough testing process and trading live.
 
 You will also learn to take control of what happens under the hood, so that you may decide *how* you are going to do your job.
 

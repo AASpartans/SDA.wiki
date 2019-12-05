@@ -25,14 +25,14 @@ Simulations take fees into account when the following piece of code is present a
 | :---: |
 | ![fee-structure](https://user-images.githubusercontent.com/13994516/63638434-0dbf3f00-c688-11e9-9b3e-7cb1ff7e4814.png) |
 
-```
+```js
 {
 "maker": 0.15,
 "taker": 0.25
 }
 ```
 
-The above configuration corresponds to standard Poloniex maker and taker fees. Remember, for the time being, [all orders placed by the Execution Engine are *market orders*](#execution-limitations), thus, the *taker* fee applies in all cases.
+The above configuration corresponds to standard Poloniex maker and taker fees. Remember, for the time being, [all orders placed by the trading bot are *market orders*](execution-limitations), thus, the *taker* fee applies in all cases.
 
 To illustrate how fees affect your bottom line, take a look at the image below.
 
@@ -44,9 +44,9 @@ The trade hits the take profit target above the Position Rate level, however, du
 
 ## Slippage
 
-[Slippage](https://en.wikipedia.org/wiki/Slippage_(finance)) is another issue you need to be aware of to more realistically evaluate a strategy. The price at which the exchange will fill the order placed by the Execution Engine is seldom going to match the conditions of the simulation.
+[Slippage](https://en.wikipedia.org/wiki/Slippage_(finance)) is another issue you need to be aware of to more realistically evaluate a strategy. The price at which the exchange will fill the order placed by the trading bot is seldom going to match the conditions of the simulation.
 
-To account for slippage during simulations, you may enter slippage values for the three different occasions in which the Execution Engine will place orders: Take Position, Take Profit and Stop.
+To account for slippage during simulations, you may enter slippage values for the three different occasions in which the trading bot will place orders: Take Position, Take Profit and Stop.
 
 | Slippage |
 | :---: |
@@ -54,7 +54,7 @@ To account for slippage during simulations, you may enter slippage values for th
 
 Simulations take *slippage* into account when the following piece of code is present and properly configured in your *Slippage* parameter:
 
-```
+```js
 {
 "positionRate": 0.1,
 "stopLoss": 0.2,
@@ -80,7 +80,7 @@ The Datetime Range parameter is used to control the period of time in which the 
 
 You will set an *initialDatetime* and a *finalDatetime*:
 
-```
+```js
 {
 "initialDatetime": "2019-09-01T00:00:00.000Z",
 "finalDatetime": "2019-09-25T00:00:00.000Z"
@@ -95,7 +95,7 @@ If you don't set a *finalDatetime* at the level of the testing session or the tr
 
 Paper trading sessions only require a *finalDatetime*. If you do not set one either at the level of the session or the trading system then the session will run for one year.
 
-```
+```js
 {
 "finalDatetime": "2020-09-25T00:00:00.000Z"
 }

@@ -1,7 +1,7 @@
 ## Topics
 
-* [Using your Mouse](#using-your-mouse)
-* [Keyboard Navigation](#keyboard-navigation)
+* [Using your mouse](#using-your-mouse)
+* [Keyboard navigation](#keyboard-navigation)
 
 ## Using your Mouse
 

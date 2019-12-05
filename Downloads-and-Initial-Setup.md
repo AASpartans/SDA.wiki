@@ -1,6 +1,6 @@
 This *Getting Started Guide* will quickly show you the very basics of the app so that you can rapidly grasp the app's potential. It will take you through a sequence of instructions that you need to follow to download and install the app, run it for the first time, import an existing strategy, run your first backtest, and, if you are up for it, start trading live.
 
-## Topics
+Please follow the version of the explanation that best suits your profile:
 
 * [The quick version for experienced PC operators](#the-quick-version-for-experienced-pc-operators)
 * [The extended version for regular folks](#the-extended-version-for-regular-folks)
@@ -19,7 +19,7 @@ You should end up with the following folder structure:
 
 > **NOTE:** Make sure the data ended up as the ```Data-Storage``` folder, right inside the ```Superalgos Desktop App``` root folder.
 
-**2. Continue with [Running the App](#running-the-app)**
+**2. Continue with [Running the App](Running-the-App)**
 
 ## The Extended Version for Regular Folks
 
@@ -37,11 +37,11 @@ You may extract/unpack the files in any location of your drive, however, we reco
 
 **3. Download the Data Package**:
 
-For your convenience and [the reasons explained elsewhere](What-to-Expect), we maintain a downloadable market-data file that you can download, so that you may be up and running as quickly as possible.
+For your convenience and [the reasons explained elsewhere](What-to-Expect), we maintain a market-data file that you can download, so that you may be up and running as quickly as possible.
 
 Go to the [latest Data release](https://github.com/Superalgos/DesktopApp/releases/tag/data.poloniex.btc.usdt.2019.10.05) and download ```Poloniex.BTC.USDT.Historic.Data.zip```.
 
-The ZIP file includes highly-compressed complete historic BTC/USDT Ploniex market data. Expect decompression to take from 30 to 60 minutes, depending on your system. Once you have the historic data, the app will make sure the data stays up to date.
+The ZIP file includes highly-compressed complete historic BTC/USDT Poloniex market data. Expect decompression to take from 30 to 60 minutes, depending on your system. Once you have the historic data, the app will make sure the data stays up to date.
 
 **4. Extract the ZIP file**:
 

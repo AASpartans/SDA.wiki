@@ -1,30 +1,28 @@
-Bots produce an output in the form of minimized text file stored with the JSON extension.
-
-Bots shipped with the app store data sets under the ```\Data-Storage\aamasters\AAMasters``` folder, sorted by bot.
+Bots have two types of outputs: data sets, and status reports.
 
 ## Topics
 
-* [File Formats](#file-formats)
-* [Types of Data Sets](#types-of-data-sets)
-* [Sensors and Indicators Output](#sensors-and-indicators-output)
-* [Trading Engine Output](#trading-engine-output)
-* [Status Reports](#status-reports)
+* [Data sets file formats](#data-sets-file-formats)
+* [Types of data sets](#types-of-data-sets)
+* [Sensors and indicators output](#sensors-and-indicators-output)
+* [Trading bot output](#trading-bot-output)
+* [Status reports](#status-reports)
 
-## File Format
+## Data Sets File Format
 
-Bots store data in the form of arrays of records, in a minimized plain text file with a ```.json``` extension, but not in the standard JSON format.
+Bots store data in the form of arrays of records, in a minimized plain text file with in the standard JSON format, although not as objects with named properties, but as arrays.
 
 [![image](https://user-images.githubusercontent.com/13994516/68998023-303eae00-08ad-11ea-9baa-ddea801c7d6d.png)](https://user-images.githubusercontent.com/13994516/68998023-303eae00-08ad-11ea-9baa-ddea801c7d6d.png)
 
-The choice of plain text for storage of large volumes of information has benefits in terms of not requireing any sophisticated technology to store and server the data (*i.e.:* no database is required).
+The choice of plain text for storage of large volumes of information has benefits in terms of not requireing any sophisticated technology to store and serve the data (*i.e.:* no database is required).
 
 Best practice indicates that there needs to be a balance between the amount of data that is stored and calculations that may be performed at runtime.
 
-Using the JSON format would be innapropriate as labels would repeat over and over, creating ridiculous amount of unnecessary information. However, using the ```.json``` extension facilitates the manipulatioon of files in the context of JavaScript and Node.JS.
+Storing objects with named properties in the JSON format would be innapropriate as labels would repeat over and over, creating ridiculous amount of unnecessary information. However, storing arrays in the JSON standard facilitates the manipulatioon of files in the context of JavaScript and Node.JS.
 
 ## Types of Data Sets
 
-A data set is a file or a collection of files
+A data set is a file or a collection of files.
 
 Different products may require—for different reasons—to store data in different kinds of structures. 
 
@@ -52,8 +50,6 @@ With all this in mind, lets go through the five different types of data sets exi
 
 * A _file sequence_ consists of sequential information that is not necessarily structured on any particular timeframe. The process stores two types of files: the one ending in _.Sequence.json_ contains the number of files in the sequence, and the sequence is formed by multiple files ending in a sequential number _(e.g. 15.json)_.
 
-* A _single file_ is pretty much just that: a data set that is stored in one file only.
-
 ## Sensors and Indicators Output
 
 The route for writing bot's output is built as follows:
@@ -80,11 +76,11 @@ _e.g.:_
 
 [![Technical-Outputs](https://user-images.githubusercontent.com/13994516/63342762-979b9f00-c34c-11e9-8975-4735f0778d35.gif)](https://user-images.githubusercontent.com/13994516/63342762-979b9f00-c34c-11e9-8975-4735f0778d35.gif)
 
-## Trading Engine Output
+## Trading Bot Output
 
-The trading engine is a particular case, as it stores data from multiple simulation and live-trading sessions, including sessions from different definitions and even workspaces.
+The trading bot is a particular case, as it stores data from multiple simulation and live-trading sessions.
 
-To do this efficiently, the trading engine creates folders for storing the output and status reports of each session, naming each folder after the session ID, which is unique across definitions.
+To do this efficiently, the trading engine creates folders for storing the output and status reports of each session, naming each folder after the session ID.
 
 If for some reason you wish to change the name of an output folder for something easier to read, you may include the following snippet under the *Edit Session* option in the menu of the corresponding session:
 

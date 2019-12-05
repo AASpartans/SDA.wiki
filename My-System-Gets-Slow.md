@@ -17,3 +17,17 @@ You may also want to switch off the layers you may not be using. Remember, every
 The physics that govern elements in the Designer help the hierarchical structure of information to self-organize. This comes at a cost in terms of processing power.
 
 You will find that freezing your definition, which in turn freezes all elements in the hierarchy, contributes to reducing the load in your CPU.
+
+**3. Close Unused Hierarchies**
+
+Make sure the two exiting team hierarchies are closed:
+
+* Hit <kbd>Ctrl or &#8984;</kbd> + <kbd>Alt</kbd> + <kbd>M</kbd> (*M* for *Masters*) to go the the Masters team hierarchy and click ![minus](https://user-images.githubusercontent.com/13994516/70234850-d7528f00-1761-11ea-8a0b-d77ac483a0ea.png) if the hierarchy is open.
+
+* Hit <kbd>Ctrl or &#8984;</kbd> + <kbd>Alt</kbd> + <kbd>S</kbd> (*S* for *Sparta*) to go the the Sparta team hierarchy and click ![minus](https://user-images.githubusercontent.com/13994516/70234850-d7528f00-1761-11ea-8a0b-d77ac483a0ea.png) if the hierarchy is open.
+
+* Hit <kbd>Ctrl or &#8984;</kbd> + <kbd>Alt</kbd> + <kbd>M</kbd> (*N* for *Network*) to go the the Network hierarchy and click ![minus](https://user-images.githubusercontent.com/13994516/70234850-d7528f00-1761-11ea-8a0b-d77ac483a0ea.png) if the hierarchy is open.
+
+You may also want to close any of the branches in your trading system that you may not be using.
+
+> **NOTE:** If this does not solve your problem and you often experience slowness or unresponsiveness when using your computer, you may want to consider upgrading your equipment. You shouldn't risk your capital with an insufficient trading infrastructure.

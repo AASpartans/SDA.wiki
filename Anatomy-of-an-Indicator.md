@@ -1,6 +1,6 @@
 The tools available for you to turn an existing data set into a new, value-added product following the *input-to-output cycle* described earlier, are scattered througout the definitions of the indicator itself.
 
-We will dive into Paula and Chris—two of the indicators that ship with the app—to learn how the bot is structured. 
+We will dive into Paula and Chris—two of the indicators that ship with the app—to learn how these bots are structured. 
 
 It is highly recommended that you follow this exploration directly on the app, so that you may clearly see the relationship among elements and play with the hierachy as we advance. Find Paula and Chris as child elements of the Masters Team hierarchy.
 
@@ -8,7 +8,7 @@ It is highly recommended that you follow this exploration directly on the app, s
 
 ## Top Level Structure
 
-Paula is the indicator building Bollinger Channels, Bollinger Standard Channels, Bollinger Subchannels and Bollinger Standard Subschannels, all of them based on the Bollinger Bands created by Chris.
+Paula is the indicator building Bollinger Channels and Bollinger SubChannels (along with chanels and subchannel objects, used by plotters), based on the Bollinger Bands created by Chris.
 
 | Process Definition | Product Definition |
 | :---: | :---: |
