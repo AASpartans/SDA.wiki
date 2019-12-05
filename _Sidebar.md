@@ -98,7 +98,7 @@ Learn how to build indicators and produce added-value data sets, the key to incr
 
 ### Processing Information
 
-* [Input-to-output cycle](Input-to-Output-Cycle.md)
+* [Input-to-output cycle](Input-to-Output-Cycle)
 * [Anatomy of an indicator](Anatomy-of-an-Indicator)
   * [Process definition](Process-Definition)
   * [Product definition](Product-Definition)
