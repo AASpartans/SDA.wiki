@@ -6,7 +6,6 @@ Bots have two types of outputs: data sets, and status reports.
 * [Types of data sets](#types-of-data-sets)
 * [Sensors and indicators output](#sensors-and-indicators-output)
 * [Trading bot output](#trading-bot-output)
-* [Status reports](#status-reports)
 
 ## Data Sets File Format
 
@@ -99,13 +98,3 @@ If you wish to know which ID corresponds to a certain session without defining a
 [![Session-ID](https://user-images.githubusercontent.com/13994516/67281472-c1e61600-f4cf-11e9-85dc-d81d7b2d014b.gif)](https://user-images.githubusercontent.com/13994516/67281472-c1e61600-f4cf-11e9-85dc-d81d7b2d014b.gif)
 
 > **NOTE:** Replace <kbd>Ctrl</kbd> with <kbd>Command</kbd> in Mac systems.
-
-## Status Reports
-
-In addition to outputting a data set, bots also store a Status Report. These reports keep crucial information that allows them and other bots to know what happened in the previous execution.
-
-Status reports are stored in the Reports folder, at the same level in the structure as the Output folder.
-
-[![Technical-Status-Report](https://user-images.githubusercontent.com/13994516/63348840-63c77600-c35a-11e9-98ad-1d9f9e1b81f1.gif)](https://user-images.githubusercontent.com/13994516/63348840-63c77600-c35a-11e9-98ad-1d9f9e1b81f1.gif)
-
-> **NOTE:** The same considerations as explained for the [Trading Engine Output](#trading-engine-output) apply for trading engine storage of status reports.

@@ -16,16 +16,6 @@ As you may figure, the possibilities are endless when you have the power to comb
 
 Let's go through the dependencies existing among the current set of bots shipped with the app...
 
-## Topics
-
-* [Charly](#charly)
-* [Bruce](#bruce)
-* [Olivia](#olivia)
-* [Tom](#tom)
-* [Chris](#chris)
-* [Paula](#paula)
-* [Jason](#jason)
-
 ## Charly
 
 Charly is a _sensor bot_. He gets both historic and live trades data from exchanges and assures consistency using recursive processes before storing it in a highly fragmented and usable data set.

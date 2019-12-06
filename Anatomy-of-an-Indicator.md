@@ -1,10 +1,22 @@
-The tools available for you to turn an existing data set into a new, value-added product following the *input-to-output cycle* described earlier, are scattered througout the definitions of the indicator itself.
+The tools available for you to turn an existing data set into a new, value-added product, are scattered througout the definitions of the indicator itself.
 
 We will dive into Paula and Chris—two of the indicators that ship with the app—to learn how these bots are structured. 
 
-It is highly recommended that you follow this exploration directly on the app, so that you may clearly see the relationship among elements and play with the hierachy as we advance. Find Paula and Chris as child elements of the Masters Team hierarchy.
+| Masters Team | Paula | Chris |
+| :---: | :---: | :---: |
+| ![team](https://user-images.githubusercontent.com/13994516/70050816-24066080-15d0-11ea-83c4-f16b71007ecb.png) | ![bot-indicator](https://user-images.githubusercontent.com/13994516/67079733-000fcc80-f194-11e9-98d7-3426dd956d65.png) | ![bot-indicator](https://user-images.githubusercontent.com/13994516/67079733-000fcc80-f194-11e9-98d7-3426dd956d65.png) |
 
-> **NOTE:** At this moment, only Paula's definitions are complete and fully set up in the Masters Team.
+It is highly recommended that you follow this exploration directly on the app, so that you may clearly see the relationship among elements and play with the hierachy as we advance. 
+
+Paula and Chris are child elements of the Masters Team hierarchy. 
+
+To find the Masters team, hit <kbd>Ctrl or &#8984;</kbd> + <kbd>Alt</kbd> + <kbd>M</kbd> (*M* for *Masters*) and click ![plus](https://user-images.githubusercontent.com/13994516/70042962-121cc180-15c0-11ea-8322-018f78524f39.PNG) on the menu. 
+
+To find Paula, hit <kbd>Ctrl or &#8984;</kbd> + <kbd>Alt</kbd> + <kbd>P</kbd> (*P* for *Paula*).
+
+To find Chris, hit <kbd>Ctrl or &#8984;</kbd> + <kbd>Alt</kbd> + <kbd>C</kbd> (*C* for *Chris*).
+
+> **NOTE:** At this moment, only Paula's definitions are complete and fully set up in the Masters Team. You may explore the indicators in the Sparta Team for more examples (hit <kbd>Ctrl or &#8984;</kbd> + <kbd>Alt</kbd> + <kbd>S</kbd> (*C* for *Sparta*)).
 
 ## Top Level Structure
 

@@ -24,7 +24,7 @@ You will not see any immediate effect in your browser, but notice how your conso
 
 [![Getting-Started-Guide-05-Console](https://user-images.githubusercontent.com/13994516/67233532-b8af6780-f443-11e9-98e0-8efec4a305fe.gif)](https://user-images.githubusercontent.com/13994516/67233532-b8af6780-f443-11e9-98e0-8efec4a305fe.gif)
 
-> **NOTE:** To know when data sets are up to date, you may find Paula under the Masters Datasets task manager, click ![plus](https://user-images.githubusercontent.com/13994516/70042962-121cc180-15c0-11ea-8322-018f78524f39.PNG) on its menu and notice the date displayed under the *Market* process. When this date reaches the present time, chances are all other data sets will be up to date as well. You may also check your console and study the logs to see if all bots are processing the current date-time.
+> **NOTE:** To know when data sets are up to date, you may find Paula under the Masters Datasets task manager, click ![plus](https://user-images.githubusercontent.com/13994516/70042962-121cc180-15c0-11ea-8322-018f78524f39.PNG) on its menu and notice the date displayed under the *Daily* process. When this date reaches the present time, chances are all other data sets will be up to date as well. You may also check your console and study the logs to see if all bots are processing the current date-time.
 
 [IMAGE]
 

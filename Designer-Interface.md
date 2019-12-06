@@ -27,7 +27,7 @@ You may also use your keyboard as follows:
 
 You may define shortcuts for frequently-used elements with the following procedure:
 
-1. Hover the mouse pointer over the target element until the menu opens up.
+1. Hover the mouse pointer over the target element until the menu opens up. This puts the element *in focus*.
 1. Click <kbd>Ctrl or &#8984;</kbd> + <kbd>Alt</kbd> + your preferred key to assign the shortcut.
 1. A sign will appear below the element confirming the assignation of the shortcut.
 
@@ -35,13 +35,13 @@ You may define shortcuts for frequently-used elements with the following procedu
 
 Repeat the same procedure to remove a shortcut.
 
-When attempting to assign a shortcut with a keyboard combination that is already in use, the app will notify of the issue. If you remove the mouse pointer from the element to repeat the assignation procedure, you will remove the shortcut that was previously in place. If you insist on the same assignation one more time, then the app will assign the keyboard shortcut as expected.
+When attempting to assign a shortcut with a keyboard combination that is already in use, the app will notify of the issue. If you insist by hitting the same keyboard combination two more times, the app will assign the shortcut as expected.
 
 [IMAGE]
 
 ## Element's Menu
 
-Hovering the mouse pointer over elements causes a menu to pop up.
+Hovering the mouse pointer over elements causes a menu to pop up. In this situation, the element is *in focus*.
 
 [![Designer-Element-Menu](https://user-images.githubusercontent.com/13994516/63047274-621e2e00-bed4-11e9-90ff-614b279c9910.gif)](https://user-images.githubusercontent.com/13994516/63047274-621e2e00-bed4-11e9-90ff-614b279c9910.gif)
 

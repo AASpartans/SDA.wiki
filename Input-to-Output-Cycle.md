@@ -21,12 +21,6 @@ That is what the app will encounter at the time of reading a typical data set.
 
 To make data usable for humans, it maps the content of each record with concepts that describe the data. Put in other words, the app labels each field so that the user doesn't need to know or remember what each data field represents, and stores the data a JSON objetcs in memory.
 
-This is what a record in JSON format may look like:
-
-```
-PENDING: I NEED AN EXAMPLE OF THIS.
-```
-
 ### 3. Calculation of Not-Stored Properties
 
 When an indicator stores data in the minimized array format discussed earlier, it may chose not to save information that is easily calculable.

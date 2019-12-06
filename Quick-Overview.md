@@ -8,6 +8,7 @@ You may also use your keyboard as follows:
 
 1. <kbd>Alt</kbd> + <kbd>&#8593;</kbd> to close the Charts and open the Designer.
 1. <kbd>Alt</kbd> + <kbd>&#8595;</kbd> to close the Designer and open the Charts.
+1. <kbd>Alt</kbd> + <kbd>&#8594;</kbd> to set the bar at the middle giving half of the screen to the Charts and the other half to the Designer.
 
 [![Overview-01-Separator](https://user-images.githubusercontent.com/13994516/67267448-9d2f7580-f4b2-11e9-8f5c-123f8b0f360b.gif)](https://user-images.githubusercontent.com/13994516/67267448-9d2f7580-f4b2-11e9-8f5c-123f8b0f360b.gif)
 

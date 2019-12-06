@@ -81,27 +81,25 @@ Learn how to build your own strategies or improve existing ones.
 * [On-screen errors and warnings](On-Screen-Errors-and-Warnings)
 * [Market data / indicators seem to be outdated](Market-Data-or-Indicators-Seem-to-be-Outdated)
 * [Reporting bugs](Reporting-Bugs)
-</details>
+* [Consulting logs](Consulting-Logs)
 
 # Mastering Data
 
-Learn how to build indicators and produce added-value data sets, the key to increasing your *intelligence*.
+Learn how to build indicators and produce added-value data sets, the key to increasing intelligence.
 
-### Conceptual Framework & Architecture
+### Conceptual Framework
 
 * [Overview](Mastering-Data-Overview)
-* [About algorithms](About-Algorithms)
-* [Outputs](Outputs)
-* [Dependencies](Dependencies)
-* [Logs](Logs)
-
-
-### Processing Information
-
-* [Input-to-output cycle](Input-to-Output-Cycle)
+* [Bots](Bots)
 * [Anatomy of an indicator](Anatomy-of-an-Indicator)
   * [Process definition](Process-Definition)
   * [Product definition](Product-Definition)
-* [Building a new indicator](Building-a-New-Indicator)
+* [Input-to-output cycle](Input-to-Output-Cycle)
+* [Datasets](Datasets)
+* [Dependencies](Dependencies)
+
+### How to...
+
+* [Build a new indicator](Build-a-New-Indicator)
 ___
 [<kbd>BACK TO TOP &#8593;</kbd>](#)

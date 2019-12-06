@@ -44,4 +44,4 @@ Your Base Asset formula contains the following piece of code, which you may conf
 
 > **NOTE**: All strategies contained within a trading system share these parameters. In other words, all strategies within the same trading system have the same base asset and share the initial balance.
 
-> **TEMPORAL LIMITATION:** At present, only one trading system is allowed at a time per each definition. If you wish to have more than one trading system, then you will create a new definition to hold the new trading system. This means that if you wish to have strategies with different base assets, you will need to create them within different trading systems, which will live in different definitions.
+Only one trading system is allowed at a time per each definition. If you wish to have more than one trading system, then you will create a new definition to hold the new trading system. This means that if you wish to have strategies with different base assets, you will need to create them within different trading systems, which will live in different definitions.
