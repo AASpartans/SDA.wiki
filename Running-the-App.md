@@ -1,10 +1,14 @@
-**1-A. In Windows systems**, use the executable file to run the app:
+## In Windows Systems
 
-Go to the ```Superalgos Desktop App``` folder and double click on ```Superalgos.exe```. Now, skip the *other systems* instructions and go directly to point 2 below.
+Use the executable file to run the app:
+
+Go to the ```Superalgos Desktop App``` folder and double click on ```Superalgos.exe```. Now, skip the *other systems* instructions and go directly to the title [What to Expect After Running the App](#what-to-expect-after-running-the-app).
 
 > **NOTE FOR DEVELOPERS:** Instead of using the executable file to run the app, you may want to use ```node run``` from within the root ```Superalgos Desktop App``` folder, to run on your full Node Js installation.
 
-**1-B. In other systems (Mac, Linux, etc.)**, download and install Node JS:
+## In other systems (Mac, Linux, etc.)
+
+Download and install Node JS:
 
 Node.js is an open-source server environment required for the app to run. Go to the [Node Js downloads page](https://nodejs.org/en/download/) and download your system's installer (the *LTS Recommended for Most Users* version is enough). Run the installer and go through the process until Node Js is installed.
 
@@ -12,19 +16,15 @@ If you are on Mac, use the Finder app to go to the ```Superalgos Desktop App``` 
 
 If you are on Linux, open a Terminal / Console, go to the ```Superalgos Desktop App``` folder, type ```node run``` and hit *Enter*.
 
-This is what you should see in your console after running the ```node run``` command:
+## What to Expect After Running the App 
 
-![Consolo-start-up](https://user-images.githubusercontent.com/13994516/67315449-e6111980-f506-11e9-8988-96e61dc7f497.PNG)
+This is what you should see in your console after running the ```node run``` command or double-clicking your executable:
+
+![Console-start-up](https://user-images.githubusercontent.com/13994516/67315449-e6111980-f506-11e9-8988-96e61dc7f497.PNG)
 
 Also, your browser should load the app and show the following screen:
 
 [![Getting-Started-Guide-01-App-Launch](https://user-images.githubusercontent.com/13994516/67231207-2907ba00-f43f-11e9-83e8-e36cc844b0eb.gif)](https://user-images.githubusercontent.com/13994516/67231207-2907ba00-f43f-11e9-83e8-e36cc844b0eb.gif)
-
-**2. Drag and drop an example workspace**: 
-
-| Workspace |
-| :---: |
-| ![workspace](https://user-images.githubusercontent.com/13994516/67235108-bd294f80-f446-11e9-8212-687786d84f80.png) |
 
 The app will load on your default browser. You should either [set Chrome as your default browser](https://support.google.com/chrome/answer/95417?co=GENIE.Platform%3DDesktop&hl=en) before executing the file or simply close the non-Chrome browser, open Chrome and go to http://localhost:1337/.
 

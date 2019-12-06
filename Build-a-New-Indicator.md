@@ -1,12 +1,12 @@
 We will go through the process required to set up a new indicator bot from scratch, using the Simple Moving Average (SMA) indicator that ships with the app as example.
 
-The indicator calculates the SMA on 20, 50, 100 and 200 periods, using Olivia's candles as input, and builds one product—Standard SMAs—stored in two data sets of market and daily files.
+The indicator's *Popular* product calculates the SMA on 20, 50, 100 and 200 periods, using Olivia's candles as input, storing two datasets of market and daily files.
 
 You may follow these sets of instructions to build your first indicator. If that is what you are doing, you will follow the same process described herein, but some of the actions may vary depending on what exactly you are trying to achieve.
 
 In that sense, a little planning is in order before you start. You will need to ask yourself some questions so that you have a clear idea of what you wish to do:
 
-* What data set do you need as input? Is it available? Which of the existing bots produces the data set you need as input?
+* What dataset do you need as input? Is it available? Which of the existing bots produces the dataset you need as input?
 
 * What products do you intend to build? 
 
@@ -14,7 +14,7 @@ In that sense, a little planning is in order before you start. You will need to 
 
 Let's get on with the task at hand...
 
-Remember instructions will be given as if you were builing the SMA indicator. You may need to adapt this guide to fit your purpouse.
+Remember instructions will be given as if you were builing the SMA indicator. You should adapt this guide to fit your purpouse.
 
 ## Add Team and Indicator
 
@@ -356,13 +356,13 @@ We are done setting up the *Product Definition*. Now it's time to get the proces
 
 ## Network Setup
 
-Go to the *Keep Datasets UP-TO-DATE* *Task Manager* and create a new *Task*. Go on and select *Add New Indicator Bot Instance* and use the following configuration: 
+Go to the *My Computer* network node and create a new *task manager*. Create a new task, and select *Add New Indicator Bot Instance* and use the following configuration: 
 
 ```js
 {
-  "team": "Sparta",
-  "bot": "SMA",
-  "repo": "SMA-Indicator-Bot"
+  "team": "YourTeamName",
+  "bot": "YourBotName",
+  "repo": "YourBotName-Indicator-Bot"
 }
 ```
 
@@ -386,7 +386,7 @@ Link each of the *Process Instances* to the corresponding *Process Definition* (
 
 That's it! You are now ready to run the *Indicator Bot Instance*. 
 
-> **NOTE:** Remember that the bot has dependencies that need to be running for it to start. Click *Run All Tasks* in the *Task Manager*.
+> **NOTE:** Remember that the bot has dependencies that need to be running for it to start. Click *Run All Tasks* in the *Masters Datasets* task manager.
 
 If everything works well, the bot should start logging the typical progress messages in the console, create the folders structure as specified before and start pilling files for each of the time periods.
 

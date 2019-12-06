@@ -1,22 +1,18 @@
 To run your first backtest you will need a functional strategy. 
 
-**Available Quick-Start Examples**
+## Available Quick-Start Examples
 
-* **```Share - Workspace - Bull run rider - USDT- 1hr.json```** is a functional USDT-based strategy designed for bull markets. You will be able to run a backtest and see the strategy in action if you use this template. All details about the strategy may be found in the [Superalgos/Strategy-USDT-BullRunRider](https://github.com/Superalgos/Strategy-USDT-BullRunRider) repository.
+* **```Backup - Workspace - Combined Bull-run rider and Weak-hands buster.json```** features the [*Bull-run Rider*](https://github.com/Superalgos/Strategy-USDT-BullRunRider) strategy (USDT) and the [*Weak-hands Buster*](https://github.com/Superalgos/Strategy-BTC-WeakHandsBuster) strategy (BTC), combined on a single workspace. Use this template if you wish to use or learn about either or both of these strategies. You may delete the one you don't need if that is the case.
 
-* **```Share - Workspace - Weak-hands buster - BTC - 1hr.json```** is a functional BTC-based strategy designed for accumulating bitcoin during bear markets or market consolidation situations. You will be able to run a backtest and see the strategy in action if you use this template. All details about the strategy may be found in the [Superalgos/Strategy-BTC-WeakHandsBuster](https://github.com/Superalgos/Strategy-BTC-WeakHandsBuster) repository.
+* **```Backup - Workspace - Empty Strategy Structure.json```** features a template containing the minimum set of elements required to build your own strategy. Elements are empty (undefined). This structure will guide you through the process of building your strategy. You will not be able to run a backtest or trade live with this template until you set up your own strategy.
 
-* **```Share - Workspace - Combined Bull run rider and Weak-hands buster - 1hr.json```** features the two strategies introduced above, combined on a single workspace. Use this template if you wish to use both strategies and your machine has above-average performance, mainly in terms of processing power.
+## Import a Workspace
 
-* **```Share - Workspace - Empty Strategy Structure Template.json```** features a template containing the minimum set of elements required to build your own strategy. Elements are empty (undefined); this is just the structure that will guide you through the process of building your strategy. You will not be able to run a backtest or trade live with this template until you set up your strategy.
-
-**1. Import a workspace**
-
-Go to the ```Superalgos Desktop App/Quick-Start-Examples``` folder, drag your preferred example file and drop it on the _Designer_ to start with a functioning workspace.
+Go to the ```Superalgos Desktop App/Quick-Start-Examples``` folder, drag ```Backup - Workspace - Combined Bull-run rider and Weak-hands buster.json``` and drop it on the _Designer_ to start with a workspace with functioning strategies.
 
 [![Getting-Started-Guide-02-Drop-Workspace](https://user-images.githubusercontent.com/13994516/67231208-2907ba00-f43f-11e9-82b4-d78c0ace4d0a.gif)](https://user-images.githubusercontent.com/13994516/67231208-2907ba00-f43f-11e9-82b4-d78c0ace4d0a.gif)
 
-**2. Run your first backtest**
+## Run Your First Backtest
 
 | Task Manager | Task | Trading Bot | Process | Backtesting Session |
 | :---: | :---: | :---: | :---: | :---: |
@@ -33,17 +29,17 @@ Look around the task manager by clicking and dragging the black background of th
 
 Notice how each *task* is followed by an instance of the *trading bot*, an instance of the trading bot *process*, and a *session*. 
 
-[IMAGE]
+[![Backtesting-01-Testing-Sessions](https://user-images.githubusercontent.com/13994516/70341072-650da780-1852-11ea-9940-60bd619ac266.gif)](https://user-images.githubusercontent.com/13994516/70341072-650da780-1852-11ea-9940-60bd619ac266.gif)
 
-Locate the backtesting session named *Back HWB* or *Back BRR* depending on the strategy you chose to import. To run a session, you first need to run the corresponding task. To do this, hover the mouse over the task that controls the backtesting session and click *Run* on the menu, then go to the backtesting session and click *Run* on the menu as well.
 
-[IMAGE]
+Locate either of the backtesting sessions named *Back HWB* or *Back BRR*. To run a session, you first need to run the corresponding task. To do this, hover the mouse over the task that controls the backtesting session and click *Run* on the menu, then go to the backtesting session and click *Run* on the menu as well.
+
+[![Backtesting-02-Run](https://user-images.githubusercontent.com/13994516/70341073-650da780-1852-11ea-80ac-f879be1d559e.gif)](https://user-images.githubusercontent.com/13994516/70341073-650da780-1852-11ea-80ac-f879be1d559e.gif)
+
 
 You just started a backtesting session with a series of pre-configured parameters, including, for instance, the date range on which the backtesting session runs. Later on, you will learn how to adjust these parameters (if you can't wait, click ![plus](https://user-images.githubusercontent.com/13994516/70042962-121cc180-15c0-11ea-8322-018f78524f39.PNG) on the backtesting session menu and you will find the parameters of the particular session). 
 
 Notice the date progress notification displayed below the backtesting session element. The session is configured to run starting on January 1st, 2019. It will run up to the latest date of your current datasets, or up to the present time if your datasets are up-to-date.
-
-[IMAGE]
 
 It may take anything between 2 to 10 minutes (depending on your machine's processing power) to finish. You can tell the process finished calculating the backtesting session once the progress date stops, and—eventually—disappears.
 
@@ -51,7 +47,7 @@ To see the backtest simulation on the charts, you first need to make sure that t
 
 To do that, go back to the backtesting session and click ![plus](https://user-images.githubusercontent.com/13994516/70042962-121cc180-15c0-11ea-8322-018f78524f39.PNG) on the left-hand side.
 
-[IMAGE]
+[![Backtesting-03-Layers](https://user-images.githubusercontent.com/13994516/70341075-65a63e00-1852-11ea-9ae4-3b58a26b3c8c.gif)](https://user-images.githubusercontent.com/13994516/70341075-65a63e00-1852-11ea-9ae4-3b58a26b3c8c.gif)
 
 Then, you may pull down the horizontal bar to go to the charts and see the simulation. Make sure you are standing on the 1 hr (one hour) time period. Notice the time box at the bottom of the charts:
 

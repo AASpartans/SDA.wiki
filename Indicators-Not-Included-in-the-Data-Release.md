@@ -5,8 +5,6 @@
 * [Moving Average Convergence/Divergence (MACD)](#moving-average-convergencedivergence-macd)
 * [Relative Strength Index (RSI)](#relative-strength-index-rsi)
 
-To use the following indicators, you first need to run the bots under the *Sparta Datasets* task manager. Hit <kbd>Ctrl or &#8984;</kbd> + <kbd>Alt</kbd> + <kbd>I</kbd> (*I* for *Indicators*) and click *Run All Tasks* in the menu. It may take several hours for bots to process all market data.
-
 > **WARNING:** Bear in mind these indicators cannot be plotted over the charts, as the corresponding plotters have not been released yet. Consider these indicators *experimental* until we can plot them over the charts and visually validate that the data makes sense.
 
 ## Simple Moving Average (SMA)

@@ -4,7 +4,7 @@ If you are a crypto-holder, you are probably looking to trade live with an open-
 
 Either way, to start trading live, follow these steps:
 
-**1. Go to the Live Sessions Task Manager** 
+## Go to the Live Sessions Task Manager
 
 | Task Manager | Task | Trading Bot | Process | Live Trading |
 | :---: | :---: | :---: | :---: | :---: |
@@ -13,13 +13,17 @@ Either way, to start trading live, follow these steps:
 
 Hit <kbd>Ctrl or &#8984;</kbd> + <kbd>Alt</kbd> + <kbd>L</kbd> (*L* for *Live trading*) to go the the *Live Sessions* task manager. Find the live trading session for the desired strategy and click ![plus](https://user-images.githubusercontent.com/13994516/70042962-121cc180-15c0-11ea-8322-018f78524f39.PNG) on the menu. 
 
-**2. Configure your base asset**
+[![Live-01-Session](https://user-images.githubusercontent.com/13994516/70344145-4c54c000-1859-11ea-950a-f1e96e3c8512.gif)](https://user-images.githubusercontent.com/13994516/70344145-4c54c000-1859-11ea-950a-f1e96e3c8512.gif)
+
+## Configure Your Base Asset
 
 | Parameters | Base Asset |
 | :---: | :---: |
 | ![parameters](https://user-images.githubusercontent.com/13994516/63508921-3f46d780-c4db-11e9-970d-8d5e2ca5ebe3.png) | ![base-asset](https://user-images.githubusercontent.com/13994516/63638431-0d26a880-c688-11e9-84f9-fa1fe5acbdbf.png) |
 
 Click ![plus](https://user-images.githubusercontent.com/13994516/70042962-121cc180-15c0-11ea-8322-018f78524f39.PNG) on the *parameters* menu, locate the *base asset* parameter and select *Edit Base Asset*.
+
+[![Live-02-Asset](https://user-images.githubusercontent.com/13994516/70344147-4c54c000-1859-11ea-85b2-e0504bb0218d.gif)](https://user-images.githubusercontent.com/13994516/70344147-4c54c000-1859-11ea-85b2-e0504bb0218d.gif)
 
 Your base asset contains the following piece of code, which you may configure to your own needs:
 
@@ -51,7 +55,7 @@ For Weak Hands Buster:
 | minimumBalance | When your overall balance combined (USDT + BTC) reaches this value, all trading stops; think of this as a general safety switch. |
 | maximumBalance | A similar concept as the minimumBalance, but on the higher side of the _initialBalance_. |
 
-**3. Enter you exchange API key**
+## Enter Your Exchange API Key
 
 | Parameters | API Key |
 | :---: | :---: |
@@ -59,13 +63,15 @@ For Weak Hands Buster:
 
 Once you've got your API Key from the exchange (see instructions for [Poloniex](Poloniex-API-Keys)), you will enter the public key and secret in the *Exchange Account Key* element: simply replace the *New Key* title with the *public key*, and enter the *secret* clicking *Edit Key Value*.
 
-[IMAGE]
+[![Live-03-Key](https://user-images.githubusercontent.com/13994516/70344148-4c54c000-1859-11ea-9c13-1a305e592c7d.gif)](https://user-images.githubusercontent.com/13994516/70344148-4c54c000-1859-11ea-9c13-1a305e592c7d.gif)
 
-**4. Check funds at the exchange** 
+> **NOTE:** You may get an error after you edit your exchange key, as indicated by the red circle surrounding the element in the image above. For the time being, it is safe to ignore the error.
+
+## Check Funds at the Exchange
 
 Simply make sure that you have enough funds at the exchange. The app will handle the error gracefully if there are no funds, but you will miss the trading opportunity.
 
-**5. Run the task and session** 
+## Run the Task and Session
 
 Go back to the task controlling the Live Trading Session, select *Run* on the menu. Then go to the *Live Trading* session and do the same. You are now trading live!
 
@@ -75,7 +81,7 @@ Go back to the task controlling the Live Trading Session, select *Run* on the me
 
 ## Trading with Both Strategies at the Same Time
 
-If you import the ```Share - Workspace - Combined Bull run rider and Weak-hands buster - 1hr.json``` workspace, you may easily trade live with both the Weak-hands Buster (BTC) and Bull-run Rider (USDT) strategies.
+You may easily trade live with both the Weak-hands Buster (BTC) and Bull-run Rider (USDT) strategies.
 
 Simply make sure that you:
 

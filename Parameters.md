@@ -1,3 +1,13 @@
+## Topics
+
+* [Introduction](#introduction)
+* [Exchange fees](#exchange-fees)
+* [Slippage](#slippage)
+* [Datetime range](#datetime-range)
+* [Time period](#time-period)
+
+## Introduction
+
 | Parameters |
 | :---: |
 | ![parameters](https://user-images.githubusercontent.com/13994516/63508921-3f46d780-c4db-11e9-970d-8d5e2ca5ebe3.png) |
@@ -7,13 +17,6 @@ Each testing session has its own set of parameters. This allows you to configure
 > **NOTE:** If any of these parameters are missing from the configuration of the testing session, the app's fallback mechanism will look for the parameters at the trading system level and use those settings instead.
 
 We covered the *Base Asset* parameter when explaining trading systems. Let's now review the rest.
-
-## Topics
-
-* [Exchange fees](#exchange-fees)
-* [Slippage](#slippage)
-* [Datetime range](#datetime-range)
-* [Time period](#time-period)
 
 ## Exchange Fees
 

@@ -1,3 +1,13 @@
+## Topics
+
+* [Introduction](#introduction)
+* [Simulation](#simulation)
+* [Formulas and conditions](#formulas-and-conditions)
+* [Strategies](#strategies)
+* [Trades](#trades)
+
+## Introduction
+
 | Layers Manager |
 | :---: |
 | ![layer-manager](https://user-images.githubusercontent.com/13994516/67079737-00a86300-f194-11e9-85cb-2704afa30f04.png) |
@@ -9,13 +19,6 @@ The layers manager and its children elements must be visible in the Designer
 Back on the charts, the following layers plot strategies' actions over the market data, providing a comprehensive set of visual clues showing how strategies would behave when trading.
 
 > **NOTE:** The examples below illustrate the [*Weak-hands Buster*](https://github.com/Superalgos/Strategy-BTC-WeakHandsBuster) strategy, designed to sell BTC as prices start dropping and re-buy BTC as prices stabilize at a lower level.
-
-## Topics
-
-* [Simulation](#simulation)
-* [Formulas and conditions](#formulas-and-conditions)
-* [Strategies](#strategies)
-* [Trades](#trades)
 
 ## Simulation
 

@@ -1,4 +1,4 @@
-The tools available for you to turn an existing data set into a new, value-added product, are scattered througout the definitions of the indicator itself.
+The tools available for you to turn an existing dataset into a new, value-added product, are scattered througout the definitions of the indicator itself.
 
 We will dive into Paula and Chris—two of the indicators that ship with the app—to learn how these bots are structured. 
 
@@ -34,7 +34,7 @@ We established earlier that bots run *processes* which create *products*. As suc
 
 An indicator may have several several processes and several products. In the case of Paula, she has two processes and four products.
 
-The reason why Paula has two processes is related to the products Paula creates and the way each data set is structured. 
+The reason why Paula has two processes is related to the products Paula creates and the way each dataset is structured. 
 
-The Multi-Period-Market process stores data in *market files* while the Multi-Period-Daily process stores files in the *daily file* [type of data set](https://github.com/Superalgos/DesktopApp/wiki/Outputs#types-of-data-sets). This is a common occurence in most indicators. The reason is that this is the desired behavior so that data may be consumed efficiently both in the lower and higher frequency time periods.
+The Multi-Period-Market process stores data in *market files* while the Multi-Period-Daily process stores files in the *daily file* [type of dataset](https://github.com/Superalgos/DesktopApp/wiki/Outputs#types-of-datasets). This is a common occurence in most indicators. The reason is that this is the desired behavior so that data may be consumed efficiently both in the lower and higher frequency time periods.
 

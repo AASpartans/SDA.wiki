@@ -1,13 +1,13 @@
-Bots have two types of outputs: data sets, and status reports.
+Bots have two types of outputs: datasets, and status reports.
 
 ## Topics
 
-* [Data sets file formats](#data-sets-file-formats)
-* [Types of data sets](#types-of-data-sets)
+* [Datasets file formats](#datasets-file-formats)
+* [Types of datasets](#types-of-datasets)
 * [Sensors and indicators output](#sensors-and-indicators-output)
 * [Trading bot output](#trading-bot-output)
 
-## Data Sets File Format
+## Datasets File Formats
 
 Bots store data in the form of arrays of records, in a minimized plain text file with in the standard JSON format, although not as objects with named properties, but as arrays.
 
@@ -19,9 +19,9 @@ Best practice indicates that there needs to be a balance between the amount of d
 
 Storing objects with named properties in the JSON format would be innapropriate as labels would repeat over and over, creating ridiculous amount of unnecessary information. However, storing arrays in the JSON standard facilitates the manipulatioon of files in the context of JavaScript and Node.JS.
 
-## Types of Data Sets
+## Types of Datasets
 
-A data set is a file or a collection of files.
+A dataset is a file or a collection of files.
 
 Different products may require—for different reasons—to store data in different kinds of structures. 
 
@@ -37,9 +37,9 @@ In other words, different densities of information require different data struct
 
 Moreover, bear in mind that data may eventually need to be transferred over the Internet, for intance when consuming indicators from a third-party node in the network. In such settings, the structure of the data becomes a critical issue and not just a matter of convenience or efficiency.
 
-In addition, you wish the trading engine to be able to evaluate conditions and situations as fast as possible, therefore, loading the minimum data required is also a performance concern.
+In addition, you wish the trading bot to be able to evaluate conditions and situations as fast as possible, therefore, loading the minimum data required is also a performance concern.
 
-With all this in mind, lets go through the five different types of data sets existing at the moment: *market files*, *daily files*, *minutes files*, *single file*, and *file sequence*. These types of data sets define the structure of the data and how it is stored.
+With all this in mind, lets go through the five different types of datasets existing at the moment: *market files*, *daily files*, *minutes files*, *single file*, and *file sequence*. These types of datasets define the structure of the data and how it is stored.
 
 * A _market file_ contains data spanning the whole existence of the market, that is, from the day the pair _(e.g. USDT-BTC)_ started trading up to the present time. The data is stored in one single file, which is appended every time the process runs generating new data.
 
@@ -53,7 +53,7 @@ With all this in mind, lets go through the five different types of data sets exi
 
 The route for writing bot's output is built as follows:
 
-```Bot Name and version > the version of AACloud (an internal platform component) > the version of the data set > Output folder```
+```Bot Name and version > the version of AACloud (an internal platform component) > the version of the dataset > Output folder```
 
 _e.g.:_
 
@@ -61,10 +61,10 @@ _e.g.:_
 \AAOlivia.1.0\AACloud.1.1\Poloniex\dataSet.V1\Output
 ```
 
-The format in which bots store their output is standardized. In an attempt to make data highly accessible, a tree-like folder structure is built following this pattern (which may slightly differ from bot to bot, depending on the specific data set):
+The format in which bots store their output is standardized. In an attempt to make data highly accessible, a tree-like folder structure is built following this pattern (which may slightly differ from bot to bot, depending on the specific dataset):
 
 ```
-Data Set Name > Process Name > Time Period > Year > Month > Day > Hour
+Dataset Name > Process Name > Time Period > Year > Month > Day > Hour
 ```
 
 _e.g.:_
@@ -79,7 +79,7 @@ _e.g.:_
 
 The trading bot is a particular case, as it stores data from multiple simulation and live-trading sessions.
 
-To do this efficiently, the trading engine creates folders for storing the output and status reports of each session, naming each folder after the session ID.
+To do this efficiently, the trading bot creates folders for storing the output and status reports of each session, naming each folder after the session ID.
 
 If for some reason you wish to change the name of an output folder for something easier to read, you may include the following snippet under the *Edit Session* option in the menu of the corresponding session:
 

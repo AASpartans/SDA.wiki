@@ -4,11 +4,11 @@
 
 A *trading system* is a collection of strategies that conform to certain *parameters*.
 
-The trading system organizes the workflow to build strategies following the framework implemented by the _Superalgos Protocol_. If you are not familiar with the protocol, please read either of the following articles:
+The trading system organizes the workflow to build strategies following the framework implemented by the _Superalgos Trading Protocol_. If you are not familiar with the protocol, please read either of the following articles:
 
-* [Superalgos Protocol V0.1 - the Short Version, for Experienced Traders](https://medium.com/superalgos/superalgos-protocol-v0-1-the-short-version-for-experienced-traders-86c3fa43f1c0).
+* [Superalgos Trading Protocol V0.1 - the Short Version, for Experienced Traders](https://medium.com/superalgos/superalgos-protocol-v0-1-the-short-version-for-experienced-traders-86c3fa43f1c0).
 
-* [Superalgos Protocol V0.1 - the Long Version, for Beginner Traders](https://medium.com/superalgos/superalgos-protocol-v0-1-the-long-version-for-beginner-traders-f293f1cc6c13).
+* [Superalgos Trading Protocol V0.1 - the Long Version, for Beginner Traders](https://medium.com/superalgos/superalgos-protocol-v0-1-the-long-version-for-beginner-traders-f293f1cc6c13).
 
 > **NOTE**: The articles above are instrumental in understanding the framework that will guide you through the process of creating strategies. The framework is not explained in this guide, therefore, we recommend you go through the article before starting work on your own strategies.
 

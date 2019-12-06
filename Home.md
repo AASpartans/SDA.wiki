@@ -4,7 +4,7 @@ The Superalgos Desktop App provides a visual environment for developing, testing
 
 **The app's vocation is to become the most comprehensive data processing and trading automation system available to all traders, data scientists, analysts and crypto holders.**
 
-The app allows designing and automating a wide variety of strategies, as well as augmenting your *intelligence* by handling and creating your own data sets, with great flexibility. 
+The app allows designing and automating a wide variety of strategies, as well as augmenting your *intelligence* by handling and creating your own datasets, with great flexibility. 
 
 This is not a simple plug-and-play bot. However, we try our best to make light use of the app as easy as possible, for instance, for loading existing strategies and trading live right off the bat, with minimal user input.
 
@@ -18,7 +18,7 @@ This manual is arranged in three sections:
 
 * **Power Use** takes you through the learning curve to modify strategies and design your own, and shows you what's under the hood of the app so that you may take control of all the resources that make up a successful trader.
 
-* **Mastering Data** pumps the potential for growing your *intelligence* through the roof by teaching you how to process data and build your own data sets. Analysing and processing data is what turns data into *information*. Using information effectively is what realises *intelligence*.
+* **Mastering Data** pumps the potential for growing your *intelligence* through the roof by teaching you how to process data and build your own datasets. Analysing and processing data is what turns data into *information*. Using information effectively is what realises *intelligence*.
 
 You may access each topic by using the menu on the right. We try our best to organize the content in a logical order, so that you are exposed to information incrementally, as you need it while you go through the learning curve.
 

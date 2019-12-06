@@ -31,13 +31,11 @@ You may define shortcuts for frequently-used elements with the following procedu
 1. Click <kbd>Ctrl or &#8984;</kbd> + <kbd>Alt</kbd> + your preferred key to assign the shortcut.
 1. A sign will appear below the element confirming the assignation of the shortcut.
 
-[IMAGE]
+[![Shortcuts](https://user-images.githubusercontent.com/13994516/70344838-f123cd00-185a-11ea-819f-92c4cf1e93ea.gif)](https://user-images.githubusercontent.com/13994516/70344838-f123cd00-185a-11ea-819f-92c4cf1e93ea.gif)
 
 Repeat the same procedure to remove a shortcut.
 
 When attempting to assign a shortcut with a keyboard combination that is already in use, the app will notify of the issue. If you insist by hitting the same keyboard combination two more times, the app will assign the shortcut as expected.
-
-[IMAGE]
 
 ## Element's Menu
 

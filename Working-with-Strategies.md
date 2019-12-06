@@ -1,8 +1,17 @@
+## Topics
+
+* [Introduction](#introduction)
+* [Situations and conditions](#situations-and-conditions)
+* [Using an existing strategy](#using-an-existing-strategy)
+* [Working with multiple strategies](#working-with-multiple-strategies)
+
+## Introduction
+
 | Definition | Trading System | Strategy |
 | :---: | :---: | :---: |
 | ![definition](https://user-images.githubusercontent.com/13994516/70050815-236dca00-15d0-11ea-9c8d-304edd640c8d.png) | ![trading-system](https://user-images.githubusercontent.com/13994516/70053113-07205c00-15d5-11ea-9618-819cf2e5a0e9.png) | ![strategy](https://user-images.githubusercontent.com/13994516/70053683-3be0e300-15d6-11ea-8ac9-6dba0ee0dfbb.png) |
 
-As the Superalgos Protocol indicates, the definition of strategies is done in stages:
+As the Superalgos Trading Protocol indicates, the definition of strategies is done in stages:
 
 * Trigger Stage
 * Open Stage
@@ -11,20 +20,13 @@ As the Superalgos Protocol indicates, the definition of strategies is done in st
 
 We will review each stage, one by one, but let's first discuss the common elements among them.
 
-Becoming familiar with the Superalgos Protocol will significantly increase your understanding of how to build strategies, so we highly recommend reading either of the following articles:
+Becoming familiar with the Superalgos Trading Protocol will significantly increase your understanding of how to build strategies, so we highly recommend reading either of the following articles:
 
-* [Superalgos Protocol V0.1 - the Short Version, for Experienced Traders](https://medium.com/superalgos/superalgos-protocol-v0-1-the-short-version-for-experienced-traders-86c3fa43f1c0).
+* [Superalgos Trading Protocol V0.1 - the Short Version, for Experienced Traders](https://medium.com/superalgos/superalgos-protocol-v0-1-the-short-version-for-experienced-traders-86c3fa43f1c0).
 
-* [Superalgos Protocol V0.1 - the Long Version, for Beginner Traders](https://medium.com/superalgos/superalgos-protocol-v0-1-the-long-version-for-beginner-traders-f293f1cc6c13).
+* [Superalgos Trading Protocol V0.1 - the Long Version, for Beginner Traders](https://medium.com/superalgos/superalgos-protocol-v0-1-the-long-version-for-beginner-traders-f293f1cc6c13).
 
 The Designer provides a graphic user interface (GUI) for traders to input the _rules_ and _formulas_ that determine the behavior of strategies. Traders need to define the rules to _trigger on_ and _trigger off_ each strategy, to _take a position_, to manage _take profit_ targets and _stops_.
-
-## Topics
-
-* [Situations and conditions](#situations-and-conditions)
-* [Comparison and logical operators](#comparison-and-logical-operators)
-* [Using an existing strategy](#using-an-existing-strategy)
-* [Working with multiple strategies](#working-with-multiple-strategies)
 
 ## Situations and Conditions
 
@@ -52,7 +54,7 @@ Put in other words, events may be triggered in different circumstances, meaning 
 
 ## Using an Existing Strategy
 
-Thanks to the implementation of the Superalgos Protocol, all strategies built within the Superalgos Desktop App are portable. This means that people may use strategies built by other people or groups of people.
+Thanks to the implementation of the Superalgos Trading Protocol, all strategies built within the Superalgos Desktop App are portable. This means that people may use strategies built by other people or groups of people.
 
 You may import any element—formulas, conditions, situations, phases, stages, complete strategies, complete trading systems, and even complete workspaces—simply by dragging and dropping them on the workspace.
 

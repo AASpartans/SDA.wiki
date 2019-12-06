@@ -16,11 +16,11 @@ The *execution started event* and the *execution finished event* are too going t
 | :---: |
 | ![output-dataset](https://user-images.githubusercontent.com/13994516/68977580-d9779c80-07f8-11ea-9c3b-a63d14138465.png) |
 
-**The *process output* defines which data sets are impacted by the process. This definition is represented by the *output dataset* elements under *process output* linked to the *dataset definition* of each of Paula's product.**
+**The *process output* defines which datasets are impacted by the process. This definition is represented by the *output dataset* elements under *process output* linked to the *dataset definition* of each of Paula's product.**
 
 For the sake of clarity, let's expand on the above statement.
 
-We stated earlier that Paula offeres four different products. Each of this products stores two data sets, one in the *market file* type of structure and one in the *daily file* type. These products are created by two processes: one of them creates the market file for each of the products, and the other one creates the daily files.
+We stated earlier that Paula offeres four different products. Each of this products stores two datasets, one in the *market file* type of structure and one in the *daily file* type. These products are created by two processes: one of them creates the market file for each of the products, and the other one creates the daily files.
 
 [![Indicators-Process-Output-01](https://user-images.githubusercontent.com/13994516/68976798-f01cf400-07f6-11ea-9ffb-198b5853a220.gif)](https://user-images.githubusercontent.com/13994516/68976798-f01cf400-07f6-11ea-9ffb-198b5853a220.gif)
 
@@ -34,9 +34,9 @@ Similarly, the *output dataset* elements of the Multi-Period-Daily process are l
 
 > **NOTE:** Notice how this link is represented by a white dotted line, instead of an orange or yellow dotted line. As you already know, yellow (or orange) lines denote a hierarchical relationship between elements. On the other hand, a white dotted line represents a functional relationship.
 
-**The ultimate effect of linking the *output dataset* with a product *dataset definition* is that—upon execution—every time the process finishes a processing cycle, it triggers an event that may be consumed by other entities. These events indicate that the corresponding data sets (the ones impacted by the process as per the *process output* definition) have been updated.**
+**The ultimate effect of linking the *output dataset* with a product *dataset definition* is that—upon execution—every time the process finishes a processing cycle, it triggers an event that may be consumed by other entities. These events indicate that the corresponding datasets (the ones impacted by the process as per the *process output* definition) have been updated.**
 
-An example of other entities that may be listening to such events is that of plotters. Plotters read data sets and create graphical representations of this data over the charts. You surely have noticed that the charts are constantly updating the information in form of candles and indicators in realtime, syncronized with the data being extracted from the exchange by Charly, the sensor bot. That kind of automatism is possible thanks to the events processes trigger every time an execution cycle is finished, signaling to everyone listening that new data is available on each of the impacted datasets.
+An example of other entities that may be listening to such events is that of plotters. Plotters read datasets and create graphical representations of this data over the charts. You surely have noticed that the charts are constantly updating the information in form of candles and indicators in realtime, syncronized with the data being extracted from the exchange by Charly, the sensor bot. That kind of automatism is possible thanks to the events processes trigger every time an execution cycle is finished, signaling to everyone listening that new data is available on each of the impacted datasets.
 
 ## Process Dependencies
 
@@ -50,7 +50,7 @@ There are three kinds of status dependencies:
 
 * **Self Reference** is mandatory, as a process will always need to read it's own status report every time it weaks up.
 
-* **Market Starting Point** is a status dependency existing on Multi-Period-Daily processes (processes that store data sets in the *daily file* structure) so that the process knows the datetime of the start of the market. Usually, this will come from Charly's Hitoric-Trades process status report. Multi-Period-Market processes do not have this type of status dependency as the date of the start of the market is implied in their own data set (a single file with all market data).
+* **Market Starting Point** is a status dependency existing on Multi-Period-Daily processes (processes that store datasets in the *daily file* structure) so that the process knows the datetime of the start of the market. Usually, this will come from Charly's Hitoric-Trades process status report. Multi-Period-Market processes do not have this type of status dependency as the date of the start of the market is implied in their own dataset (a single file with all market data).
 
 * **Market Ending Point** is a status dependency existing both in Multi-Period-Market and Multi-Period-Daily processes so that the process knows the datetime of the end of the market.
 
@@ -58,19 +58,19 @@ There are three kinds of status dependencies:
 
 The image above shows Paula's Multi-Period-Market process status dependencies. As explained above, both the ```Self Reference``` and ```Market Ending Point``` are present.
 
-Paula builds different types of Bollinger Channels based on the Bollinger Bands created by Chris. That is why the Market Ending Point status dependency links to Chris' Multi-Period-Market status report. Paula needs to know up to what date Chris has updated its data sets so that she knows up to which date to process her own.
+Paula builds different types of Bollinger Channels based on the Bollinger Bands created by Chris. That is why the Market Ending Point status dependency links to Chris' Multi-Period-Market status report. Paula needs to know up to what date Chris has updated its datasets so that she knows up to which date to process her own.
 
 Bear in mind that all of these bots need to be autonomous and resilient. Figure that Chris may be manually stopped, it's data may be erased, or something else may happen that makes Chris fall behind. In such cases, if Paula finds that her data is up to date with Chris' or maybe even further ahead in datetime, she will not run until Chris catches up. 
 
-This means Paula will preserve her data set so that other's may relie on it and use it independently of the fate of Chris' data set.
+This means Paula will preserve her dataset so that other's may relie on it and use it independently of the fate of Chris' dataset.
 
 | Data Dependency |
 | :---: |
 | ![data-dependency](https://user-images.githubusercontent.com/13994516/68991343-0dd17400-085e-11ea-8cb2-dc144082370c.png) |
 
-**The definition of *data dependencies* tell us which data sets the processes uses as input.**
+**The definition of *data dependencies* tell us which datasets the processes uses as input.**
 
-The concept is quite straightforward. Paula depends on Chris' data sets as input to build her own.
+The concept is quite straightforward. Paula depends on Chris' datasets as input to build her own.
 
 In the image below, you will see Paula's Multi-Period-Market process *data dependecy* linking to Chris' Multi-Period-Market *dataset definition* of the Bollinger Bands product. 
 
@@ -84,7 +84,7 @@ You may think as the *execution finished event* as an event that is broadcasted 
 
 This comes very handy for processes that need to wait for other processes to finish in order to start their own execution.
 
-We have already established that Paula has a *data dependency* with Chris' data sets and that she reads Chris' status reports to know up to which datetime Chris has updated his data sets.
+We have already established that Paula has a *data dependency* with Chris' datasets and that she reads Chris' status reports to know up to which datetime Chris has updated his datasets.
 
 The one missing piece of information Paula requires is when she should run. By linking Paula's processes *execution started event* with Chris' processes *execution finished events* Paula knows exactly when to start her processes, right after Chris' have finished.
 

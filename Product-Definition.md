@@ -50,7 +50,7 @@ Record properties have an internal configuration:
 
 * ```isString``` determines if the field is a text string or if, in turn, is a numeric field. Dates are stored in the *epoch* format, which is numeric. The reason why this configuration is important is because fields which are strings need to be stored between "double quotes".
 
-* ```isCalculated``` determines if the field is stored in the data set or if, instead, is calculated at a later stage, as explained in the *input to output cycle* earlier. A value *true* means that the record is not stored. In  the case ```isCaculated``` is not defined in the configuration, it is assumed to be false.
+* ```isCalculated``` determines if the field is stored in the dataset or if, instead, is calculated at a later stage, as explained in the *input to output cycle* earlier. A value *true* means that the record is not stored. In  the case ```isCaculated``` is not defined in the configuration, it is assumed to be false.
 
 [![Indicators-Record-Definitions-01](https://user-images.githubusercontent.com/13994516/69139160-3ce72000-0ac0-11ea-9566-a259c9ea6194.gif)](https://user-images.githubusercontent.com/13994516/69139160-3ce72000-0ac0-11ea-9566-a259c9ea6194.gif)
 
@@ -60,7 +60,7 @@ You will notice some *record properties* may have a formula attached. **In this 
 
 The formula may act in slightly different ways depending on the ```isCaculated``` attribute in the *property definition* configuration:
 
-* When a property is calculated (```"isCalculated": true```), the formula assigns to the property a value that is calculated in the *calculations procedure* (we will study this procedure further down this explantion). Even if the property is not stored in the data set, it is made available as a *calculated property* to other bots that may have the data set as input.
+* When a property is calculated (```"isCalculated": true```), the formula assigns to the property a value that is calculated in the *calculations procedure* (we will study this procedure further down this explantion). Even if the property is not stored in the dataset, it is made available as a *calculated property* to other bots that may have the dataset as input.
 
 * When a property is not calculated (```"isCalculated": false``` or the attribute is not defined in the configuration) the formula is applied in the *data building procedure* (we will get to that later on too).
 
@@ -70,7 +70,7 @@ The image above shows Chris' Bollinger Band product *record definitions*. Notice
 
 ## Dataset Definition
 
-Data sets are defined via a configuration script that contains roughly the following information:
+Datasets are defined via a configuration script that contains roughly the following information:
 
 ```js
 {
@@ -84,15 +84,15 @@ Data sets are defined via a configuration script that contains roughly the follo
 
 The code is pretty much self explanatory:
 
-* ```codeName``` is the name of the data set as used within the code.
+* ```codeName``` is the name of the dataset as used within the code.
 
-* ```type``` refers to the type of data set as described in the [Outputs](outputs#types-of-data-sets) section.
+* ```type``` refers to the type of dataset as described in the [Outputs](outputs#types-of-datasets) section.
 
-* ```validPeriods``` refers to the timeperiods covered in the data set.
+* ```validPeriods``` refers to the timeperiods covered in the dataset.
 
 * ```filePath``` sets the path on which files will be stored.
 
-* ```fileName``` sets the name of the files that constitute the data set.
+* ```fileName``` sets the name of the files that constitute the dataset.
 
 [![Indicators-Dataset-Definitions-Links-01](https://user-images.githubusercontent.com/13994516/69176546-324f7980-0b06-11ea-91cb-1b421f62d466.gif)](https://user-images.githubusercontent.com/13994516/69176546-324f7980-0b06-11ea-91cb-1b421f62d466.gif)
 
@@ -148,7 +148,7 @@ As you may see, the first block of code determines the direction of the channel 
 
 ## Data Building Procedure
 
-The *data building procedure* is the section in which the operations the bot will perform on the input data set are defined. These operations should result in the values of the properties previously defined.
+The *data building procedure* is the section in which the operations the bot will perform on the input dataset are defined. These operations should result in the values of the properties previously defined.
 
 | Procedure Initialization | Procedure Loop |
 | :---: | :---: |
@@ -156,7 +156,7 @@ The *data building procedure* is the section in which the operations the bot wil
 
 As you may figure, the *data building procedure* works pretty much like the *calculations procedure*, with a *procedure initialization* branch and a *procedure loop* branch.
 
-Let's take a peek at the code Paula uses to build the Bollinger Standard Channels out of the Bollinger Bands data set offered by Chris.
+Let's take a peek at the code Paula uses to build the Bollinger Standard Channels out of the Bollinger Bands dataset offered by Chris.
 
 Procedure initialization:
 
@@ -178,4 +178,4 @@ if (record.previous !== undefined) {
 
 Simple right? 
 
-Indeed. You may recall that the Bollinger Standard Channel product has four different *record properties* defined: *begin* and *end*, which are dates taken directly from the input data source, *direction*, which is handed by Chris as a calculated property, and *period*, which is all Paula needs to calculate to build this new data set.
+Indeed. You may recall that the Bollinger Standard Channel product has four different *record properties* defined: *begin* and *end*, which are dates taken directly from the input data source, *direction*, which is handed by Chris as a calculated property, and *period*, which is all Paula needs to calculate to build this new dataset.

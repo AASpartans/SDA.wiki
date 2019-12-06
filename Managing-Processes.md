@@ -19,9 +19,9 @@ There currently are three kinds of bots that you will run to provide you with th
 
 * **Sensor Bots:** they extract raw data from external sources (*i.e.: exchanges, Twitter, etc.*);
 
-* **Indicator Bots:** they process data to produce elaborate data sets;
+* **Indicator Bots:** they process data to produce elaborate datasets;
 
-* **Trading Bot:** based on data sets exposed as products by other bots (counting sensors, indicators and even other trading bots), a trading bot applies the trading logic defined on a trading system to, on one side, generate a complete trading simulation (outputting datasets that include trades, the action of strategies, validation of conditions, etc.), and on the other side, manages the execution of orders when on a live-trading session.
+* **Trading Bot:** based on datasets exposed as products by other bots (counting sensors, indicators and even other trading bots), a trading bot applies the trading logic defined on a trading system to, on one side, generate a complete trading simulation (outputting datasets that include trades, the action of strategies, validation of conditions, etc.), and on the other side, manages the execution of orders when on a live-trading session.
 
 ## Current Task Managers
 
@@ -37,15 +37,11 @@ This task manager has several tasks, each controlling one of the bot instances r
 
 Having all data your strategy consumes up-to-date is a requirement for paper trading, forward testing, and live trading sessions. If you wish to have the data up-to-date, you need to *Start All Tasks* using the menu. 
 
-[IMAGE]
-
 ### Sparta Indicators
 
 Hit <kbd>Ctrl or &#8984;</kbd> + <kbd>Alt</kbd> + <kbd>I</kbd> (*I* for *Indicators*) to quickly find the *Sparta Indicators* task manager. Again,Sparta is the name of the *team* that created this particular set of indicators.
 
-If you wish to use these indicators in your strategies, you need to *Run All Tasks* to have the bots create the corresponding data sets.
-
-> **NOTE:** You do not *need* to run all tasks! If you wish to use only *some* of these indicators, you may as well save on processing power and disk space by turning on only those you wish to use.
+If you wish to use these indicators in your strategies, please follow the guide about [Using indicators not included in the data release](Using-Indicators-Not-Included-in-the-Data-Release).
 
 
 ### Testing Sessions
@@ -53,8 +49,6 @@ If you wish to use these indicators in your strategies, you need to *Run All Tas
 Hit <kbd>Ctrl or &#8984;</kbd> + <kbd>Alt</kbd> + <kbd>T</kbd> (*T* for *Testing*) to find the *Testing Sessions* task manager.
 
 This is the task manager you will use to run the trading bot instances in charge of running both backtesting and paper-trading sessions.
-
-[IMAGE]
 
 ### Live Sessions
 

@@ -47,6 +47,7 @@ Learn how to build your own strategies or improve existing ones.
 * [Internal variables](Internal-Variables)
 * [Indicators included in the data release](Indicators-Included-in-the-Data-Release)
 * [Indicators not included in the data release](Indicators-Not-Included-in-the-Data-Release)
+* [Using indicators not included in the data release](Using-Indicators-Not-Included-in-the-Data-Release)
 
 ### Network
 
@@ -85,7 +86,7 @@ Learn how to build your own strategies or improve existing ones.
 
 # Mastering Data
 
-Learn how to build indicators and produce added-value data sets, the key to increasing intelligence.
+Learn how to build indicators and produce added-value datasets, the key to increasing intelligence.
 
 ### Conceptual Framework
 

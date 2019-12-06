@@ -1,17 +1,20 @@
-Different bots running within the app produce data products that others may consume. These products are available for you to use within your strategies.
-
-Data sets are stored as a collection of sequential records and you may access any of the properties (fields) of each record.
-
-To do that, you will use the following syntax: ```.productName``` + ```.propertyName```. 
-
-The above syntax returns the value of the property of the declared product at the latest closed candle. This is common throughout all available data sets.
-
 ## Topics
 
+* [Introduction](#introduction)
 * [Specifying the time period](#specifying-the-time-period)
 * [Previous property](#previous-property)
 * [Alternative to the previous property](#alternative-to-the-previous-property)
 * [Comparison and logical operators](#comparison-and-logical-operators)
+
+## Introduction
+
+Different bots running within the app produce data products that others may consume. These products are available for you to use within your strategies.
+
+Datasets are stored as a collection of sequential records and you may access any of the properties (fields) of each record.
+
+To do that, you will use the following syntax: ```.productName``` + ```.propertyName```. 
+
+The above syntax returns the value of the property of the declared product at the latest closed candle. This is common throughout all available datasets.
 
 ## Specifying the Time Period
 

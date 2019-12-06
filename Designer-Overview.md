@@ -1,3 +1,11 @@
+## Topics
+
+* [Introduction](#introduction)
+* [Hierarchies](#hierarchies)
+* [Workspace](#workspace)
+
+## Introduction
+
 The Designer features a visual interface in which all *elements* (pieces of information encompassing strategies, processes, source code and other concepts) are represented by icons.
 
 Icons are organized in hierarchical structures representing the relationship among elements.
@@ -26,11 +34,11 @@ The *network* represents the relationship of certain elements with the physical 
 | :---: |
 | ![team](https://user-images.githubusercontent.com/13994516/70050816-24066080-15d0-11ea-83c4-f16b71007ecb.png) |
 
-Data sets and algorithms available through the app are developed and maintained by *teams* of developers and/or analysts. Teams' hierarchies hold the elements that make up these algorithms.
+Datasets and algorithms available through the app are developed and maintained by *teams* of developers and/or analysts. Teams' hierarchies hold the elements that make up these algorithms.
 
 The head of each of these hierarchies is represented by the corresponding icons surrounded by a white ring so that they are easier to locate within the workspace.
 
-[IMAGE]
+[![Hierarchies](https://user-images.githubusercontent.com/13994516/70344641-70fd6780-185a-11ea-99bc-d62af0385756.gif)](https://user-images.githubusercontent.com/13994516/70344641-70fd6780-185a-11ea-99bc-d62af0385756.gif)
 
 ## Workspace
 
