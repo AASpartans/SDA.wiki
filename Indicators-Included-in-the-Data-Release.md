@@ -2,7 +2,7 @@
 
 * [Candles](#candles)
 * [Bollinger Bands (BB)](#bollinger-bands-bb)
-* [Percentage Bandwidthb (%B)](#percentage-bandwidth-b)
+* [Percentage Bandwidth (%B)](#percentage-bandwidth-b)
 * [Bollinger Channels (BC)](#bollinger-channels-bc)
 * [Bollinger SubChannels (BSC)](#bollinger-subchannels-bsc)
 
