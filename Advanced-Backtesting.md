@@ -80,7 +80,7 @@ Being able to run multiple backtesting sessions allows you to speed up the strat
 
 For instance, you may want to check how different variations of a condition in the *take position event* affect the results. To tests all variations at the same time, you would:
 
-**1.** Replicate a backtesting session backing up the corresponding *process* element (along with its children) and dropping the backup on your workspace, as many times as you require, [attaching it](https://github.com/Superalgos/Platform/wiki/Interface#detachment-and-attachment-of-elements) to an available trading bot.
+**1.** Replicate a backtesting session backing up the corresponding *process* element (along with its children) and dropping the backup on your workspace, as many times as you require, [attaching it](Designer-Interface#detachment-and-attachment-of-elements) to an available trading bot.
 
 **2.** Rename each backtesting session with a significant name that is related to the different variations of the condition you wish to test.
 

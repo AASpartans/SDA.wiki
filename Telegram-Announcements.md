@@ -103,7 +103,7 @@ Remember you may set up announcements for any of the events listed in the [Overv
 
 ### Dynamic Content
 
-To broadcast more elaborate messages that may include dynamic values of any of the [available variables](https://github.com/Superalgos/Platform/wiki/Available-Variables), use the announcement menu to *Add Formula*.
+To broadcast more elaborate messages that may include dynamic values of any of the current indicators or internal variables, use the announcement menu to *Add Formula*.
 
 The typical set up for a dynamic message consists of building a string by alternating "text between double quotes" with variables, separating them with plus signs (+).
 
