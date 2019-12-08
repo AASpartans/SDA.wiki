@@ -68,7 +68,7 @@ If we consider that one Bollinger Channel can have sub-channels in the same dire
 
 ## Pending Layers
 
-Elsewhere in this User Manual, you will find references to indicators that do not appear in the above list. The reason for this is that those indicators have no plotter to represent them graphically over the charts. The functionality to build plotters is currently being built, therefore, the corresponding layers will become available soon.
+Elsewhere in this User Manual, you will find references to indicators that do not appear in the above list. The reason for this is that those indicators have no plotter to represent them graphically over the charts. The functionality to build plotters is currently being developed, therefore, the corresponding layers will become available soon.
 
 ## Simulation Layers
 

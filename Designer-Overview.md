@@ -19,19 +19,19 @@ Each element in the hierarchy is connected by either a yellow or orange dotted l
 There are three main hierarchies:
 
 | Definitions |
-| :---: |
+| :---------: |
 | ![definition](https://user-images.githubusercontent.com/13994516/70050815-236dca00-15d0-11ea-9c8d-304edd640c8d.png) | 
 
 A *definition* is the head of the hierarchical structure that contains every single element describing a trading system and it's strategies. |
 
 | Network |
-| :---: |
+| :---------: |
 | ![network](https://user-images.githubusercontent.com/13994516/66855353-59ed7800-ef83-11e9-8de9-db40971faa7b.png) |
 
 The *network* represents the relationship of certain elements with the physical location in which each of them lives or functions. For instance, a certain process my run in your machine, or some other *node* in the network.
 
 | Teams |
-| :---: |
+| :---------: |
 | ![team](https://user-images.githubusercontent.com/13994516/70050816-24066080-15d0-11ea-83c4-f16b71007ecb.png) |
 
 Datasets and algorithms available through the platform are developed and maintained by *teams* of developers and/or analysts. Teams' hierarchies hold the elements that make up these algorithms.

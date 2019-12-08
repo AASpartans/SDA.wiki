@@ -6,7 +6,7 @@ If you don't consider yourself an early adopter and usually go to your 10-year-o
 
 What you will get is a client application that runs entirely on users' machines. This is to fulfill the design principle of a trustless deployment: you don't need to trust any third party with your strategies, exchange API keys, personal information, or funds.
 
-If you haven't seen it yet, there is a thorough description of the platform including introduction videos [on the website](https://superalgos.org/tools-superalgos--platform.shtml).
+If you haven't seen it yet, there is a thorough description of the platform including introduction videos [on the website](https://superalgos.org/tools-superalgos-platform.shtml).
 
 ## A Rather Big Download
 
