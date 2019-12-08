@@ -1,4 +1,4 @@
-<details><summary><b>Not sure if this is the right app for you? Click to learn what to expect before you install.</b></summary>
+<details><summary><b>Not sure if this is the right platform for you? Click to learn what to expect before you install.</b></summary>
 
 * [What to expect](What-to-Expect)
 * [System requirements](System-Requirements)
@@ -11,7 +11,7 @@ Learn the basic operation and how to start trading live with open-source strateg
 ### Getting Started
 
 * [Downloads and initial setup](Downloads-and-Initial-Setup)
-* [Running the app](Running-the-App)
+* [Running the platform](Running-the-Platform)
 * [Quick overview](Quick-Overview)
 
 ### Test & Trade Live

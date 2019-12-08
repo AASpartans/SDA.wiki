@@ -2,7 +2,7 @@
 
 * [Overview](#overview)
 * [Setting Up a Telegram Bot and Telegram Group](#setting-up-a-telegram-bot-and-telegram-group)
-* [Setting Up the Telegram Bot in the App](#setting-up-the-telegram-bot-in-the-app)
+* [Setting Up the Telegram Bot in the Platform](#setting-up-the-telegram-bot-in-the-platform)
 * [Create Your Announcements](#create-your-announcements)
   * [Plain Text](#plain-text)
   * [Dynamic Content](#dynamic-content)
@@ -27,7 +27,7 @@ Supported events are:
 
 The current implementation is based on broadcasting announcements via Telegram bots.
 
-The app uses Telegram's bots API to interact with a Telegram bot you will create. The bot will be added as a user in the Telegram group of your choice in which it will deliver the announcements as per the configuration you will set up in the app.
+The platform uses Telegram's bots API to interact with a Telegram bot you will create. The bot will be added as a user in the Telegram group of your choice in which it will deliver the announcements as per the configuration you will set up in the platform.
 
 Announcements may be triggered within any of the running modes available, including backtesting, paper trading, forward-testing, and live trading.
 
@@ -45,7 +45,7 @@ You will need this token at a later time.
 
 **2.** Go to or create the desired Telegram group in which your bot will broadcast announcements. Add both your bot and user [@myidbot](https://telegram.me/myidbot) to the group. Then type and send ```/getgroupid``` in the group. IDBot will answer with the group's ID. You will need this ID at a later time.
 
-## Setting Up the Telegram Bot in the App
+## Setting Up the Telegram Bot in the Platform
 
 **1.** You will set up your bot in a backtesting session, so that you may easily test the announcements. Go to any of your backtesting sessions and add the *Social Bot* element using the menu.
 
@@ -60,9 +60,9 @@ For example:
 }
 ```
 
-[![Telegram-bot-01-Create-in-app](https://user-images.githubusercontent.com/13994516/68231138-c09e0880-fffa-11e9-8ed2-b2fdcb76afe9.gif)](https://user-images.githubusercontent.com/13994516/68231138-c09e0880-fffa-11e9-8ed2-b2fdcb76afe9.gif)
+[![Telegram-bot-01-Create-in-platform](https://user-images.githubusercontent.com/13994516/68231138-c09e0880-fffa-11e9-8ed2-b2fdcb76afe9.gif)](https://user-images.githubusercontent.com/13994516/68231138-c09e0880-fffa-11e9-8ed2-b2fdcb76afe9.gif)
 
-The app now has everything it needs to communicate with your Telegram bot.
+The platform now has everything it needs to communicate with your Telegram bot.
 
 ## Create Your Announcements
 
@@ -103,7 +103,7 @@ Remember you may set up announcements for any of the events listed in the [Overv
 
 ### Dynamic Content
 
-To broadcast more elaborate messages that may include dynamic values of any of the [available variables](https://github.com/Superalgos/DesktopApp/wiki/Available-Variables), use the announcement menu to *Add Formula*.
+To broadcast more elaborate messages that may include dynamic values of any of the [available variables](https://github.com/Superalgos/Platform/wiki/Available-Variables), use the announcement menu to *Add Formula*.
 
 The typical set up for a dynamic message consists of building a string by alternating "text between double quotes" with variables, separating them with plus signs (+).
 
@@ -118,7 +118,7 @@ For example, a typical announcement formula for the take position event may look
 ```
 Selling BTC at $9703, with stop at $9896 and TP target at $9115
 ```
-> **NOTE:** If your formula is valid, the app will ignore the plain text version you may have set up. If for any reason the formula results in an error, then the plain text version will be used.
+> **NOTE:** If your formula is valid, the platform will ignore the plain text version you may have set up. If for any reason the formula results in an error, then the plain text version will be used.
 
 #### Announcements on Stop and Take Profit Phases
 

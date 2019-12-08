@@ -34,7 +34,7 @@ The *network* represents the relationship of certain elements with the physical 
 | :---: |
 | ![team](https://user-images.githubusercontent.com/13994516/70050816-24066080-15d0-11ea-83c4-f16b71007ecb.png) |
 
-Datasets and algorithms available through the app are developed and maintained by *teams* of developers and/or analysts. Teams' hierarchies hold the elements that make up these algorithms.
+Datasets and algorithms available through the platform are developed and maintained by *teams* of developers and/or analysts. Teams' hierarchies hold the elements that make up these algorithms.
 
 The head of each of these hierarchies is represented by the corresponding icons surrounded by a white ring so that they are easier to locate within the workspace.
 

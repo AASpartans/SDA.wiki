@@ -6,7 +6,7 @@
 
 The two fundamental elements of a process that need to be defined are the *process output* and the *process dependencies*. We will explore these two in detail.
 
-You know from the Theoretical Framework what a [status report](https://github.com/Superalgos/DesktopApp/wiki/Outputs#Stauts-Reports) is. Status reports are handled internally by the bot and there isn't much more you need to know about them at this point. We will get back to status reports later on. 
+You know from the Theoretical Framework what a [status report](https://github.com/Superalgos/Platform/wiki/Outputs#Stauts-Reports) is. Status reports are handled internally by the bot and there isn't much more you need to know about them at this point. We will get back to status reports later on. 
 
 The *execution started event* and the *execution finished event* are too going to be described in detail. 
 

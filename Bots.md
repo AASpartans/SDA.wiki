@@ -12,7 +12,7 @@ Each bot may have several processes, and processes don't necessarily have a one-
 
 The datasets processes create are part of the _output_ of bots, and are stored in the file system. Processes also produce and store a second valuable piece of information: _status reports_.
 
-Status reports serve as temporal annotations that bots read every time they are called by the app to know what was done in the previous run and what the state of affairs is at present. Status reports are dynamic, and they change constantly, with updates after every single run of the associated process.
+Status reports serve as temporal annotations that bots read every time they are called by the platform to know what was done in the previous run and what the state of affairs is at present. Status reports are dynamic, and they change constantly, with updates after every single run of the associated process.
 
 Upon execution, bots run in a branched sequence determined by their *status and data dependecies*. For instance, if bot A depends on the data produced by bot B, then bot A will be configured to run as soon as bot B finishes it's execution.
 

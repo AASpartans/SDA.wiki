@@ -16,7 +16,7 @@ The trading system organizes the workflow to build strategies following the fram
 
 Parameters are both a property of the trading system and of the testing and live trading sessions that engage with the trading system.
 
-Precedence lies with the parameters defined at the level of the sessions. The app implements a fallback mechanism by which, in case a certain parameter is not found at the level of the session, the information is retrieved from the trading system.
+Precedence lies with the parameters defined at the level of the sessions. The platform implements a fallback mechanism by which, in case a certain parameter is not found at the level of the session, the information is retrieved from the trading system.
 
 The one parameter that needs to be defined early on is the *base asset*, that is, the side of the market you wish to stand on when you are out of the trade, with no open positions. We will review the rest of the trading system parameters later on when discussing testing and live trading sessions.
 

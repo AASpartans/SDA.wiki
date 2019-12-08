@@ -1,4 +1,4 @@
-These are properties managed internally by the app that are made available for using within strategies.
+These are properties managed internally by the platform that are made available for using within strategies.
 
 ```strategyStage```: Possible values are ```"No Stage"```, ```"Trigger Stage"```, ```"Open Stage"```, ```"Manage Stage"```, and ```"Close Stage"```.
 

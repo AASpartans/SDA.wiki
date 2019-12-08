@@ -18,4 +18,4 @@ Once you create your key, the system will present it as follows...
 
 **Make sure you DO NOT enable withdrawals nor IP access restrictions.**
 
-Copy the *secret* to use it in the Superalgos Desktop App. Once you leave this screen, recovering your secret requires an email validation process.
+Copy the *secret* to use it in the Superalgos Platform. Once you leave this screen, recovering your secret requires an email validation process.

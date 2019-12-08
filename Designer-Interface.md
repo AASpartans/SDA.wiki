@@ -35,7 +35,7 @@ You may define shortcuts for frequently-used elements with the following procedu
 
 Repeat the same procedure to remove a shortcut.
 
-When attempting to assign a shortcut with a keyboard combination that is already in use, the app will notify of the issue. If you insist by hitting the same keyboard combination two more times, the app will assign the shortcut as expected.
+When attempting to assign a shortcut with a keyboard combination that is already in use, the platform will notify of the issue. If you insist by hitting the same keyboard combination two more times, the platform will assign the shortcut as expected.
 
 ## Element's Menu
 
@@ -49,11 +49,11 @@ The following menu options are tools that will help you manipulate the arrangeme
 | --- | --- |
 | ![fix-pinned](https://user-images.githubusercontent.com/13994516/63041034-2df04080-bec7-11e9-88d3-8b7c1d42a666.png) | The element is pinned to the workspace on a specific X-Y coordinate. |
 | ![menu-fix-unpinned](https://user-images.githubusercontent.com/13994516/63041045-35afe500-bec7-11e9-8f21-c8b3b66d3a0b.png) | The element is free, not pinned. |
-| ![menu-mobility-freeze](https://user-images.githubusercontent.com/13994516/63041051-39436c00-bec7-11e9-8194-7cdd113147e4.png) | The element's connections with its parent and children are frozen. Connecting lines are blue. If you freeze the head element of a hierarchy, then the whole hierarchy is frozen. Freezing elements release CPU resources, as the app stops calculating their position and status. | 
+| ![menu-mobility-freeze](https://user-images.githubusercontent.com/13994516/63041051-39436c00-bec7-11e9-8194-7cdd113147e4.png) | The element's connections with its parent and children are frozen. Connecting lines are blue. If you freeze the head element of a hierarchy, then the whole hierarchy is frozen. Freezing elements release CPU resources, as the platform stops calculating their position and status. | 
 | ![menu-mobility-unfreeze](https://user-images.githubusercontent.com/13994516/63041053-3b0d2f80-bec7-11e9-8b6f-ebe50dcb4d25.png) |  The element's connections are unfrozen. If you click the option to unfreeze an element and the element does not change its status, that is because a higher element in the hierarchy is still frozen. | 
 | ![menu-tensor-fixed-angles](https://user-images.githubusercontent.com/13994516/63041062-3fd1e380-bec7-11e9-814f-e8cabc90fd12.png) | The element is locked to a rotational symmetry in relation with the rest of the elements at the same level of the hierarchy, thus all angles between elements are equal. The connection lines are orange.| 
 | ![menu-tensor-free-angles](https://user-images.githubusercontent.com/13994516/63041066-42343d80-bec7-11e9-828e-b2d9a191fea2.png)  | The element is not locked in a rotational symmetry; instead, angles are free. The connection lines are yellow.| 
-| ![menu-tree-minus](https://user-images.githubusercontent.com/13994516/63041070-44969780-bec7-11e9-9a42-3f13264b3ed2.png) | Clicking the _minus_ button contracts the branch hiding child elements. This also has the effect of releasing CPU resources as the app stops calculating their position and status.| 
+| ![menu-tree-minus](https://user-images.githubusercontent.com/13994516/63041070-44969780-bec7-11e9-9a42-3f13264b3ed2.png) | Clicking the _minus_ button contracts the branch hiding child elements. This also has the effect of releasing CPU resources as the platform stops calculating their position and status.| 
 | ![menu-tree-plus](https://user-images.githubusercontent.com/13994516/63041077-45c7c480-bec7-11e9-965c-38e4fd706c38.png) | Clicking the _plus_ button expands the branch of child elements. | 
 
 The rest of the menu options available in most elements are the following:

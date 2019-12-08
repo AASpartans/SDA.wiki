@@ -1,12 +1,12 @@
 The tools available for you to turn an existing dataset into a new, value-added product, are scattered througout the definitions of the indicator itself.
 
-We will dive into Paula and Chris—two of the indicators that ship with the app—to learn how these bots are structured. 
+We will dive into Paula and Chris—two of the indicators that ship with the platform—to learn how these bots are structured. 
 
 | Masters Team | Paula | Chris |
 | :---: | :---: | :---: |
 | ![team](https://user-images.githubusercontent.com/13994516/70050816-24066080-15d0-11ea-83c4-f16b71007ecb.png) | ![bot-indicator](https://user-images.githubusercontent.com/13994516/67079733-000fcc80-f194-11e9-98d7-3426dd956d65.png) | ![bot-indicator](https://user-images.githubusercontent.com/13994516/67079733-000fcc80-f194-11e9-98d7-3426dd956d65.png) |
 
-It is highly recommended that you follow this exploration directly on the app, so that you may clearly see the relationship among elements and play with the hierachy as we advance. 
+It is highly recommended that you follow this exploration directly on the platform, so that you may clearly see the relationship among elements and play with the hierachy as we advance. 
 
 Paula and Chris are child elements of the Masters Team hierarchy. 
 
@@ -36,5 +36,5 @@ An indicator may have several several processes and several products. In the cas
 
 The reason why Paula has two processes is related to the products Paula creates and the way each dataset is structured. 
 
-The Multi-Period-Market process stores data in *market files* while the Multi-Period-Daily process stores files in the *daily file* [type of dataset](https://github.com/Superalgos/DesktopApp/wiki/Outputs#types-of-datasets). This is a common occurence in most indicators. The reason is that this is the desired behavior so that data may be consumed efficiently both in the lower and higher frequency time periods.
+The Multi-Period-Market process stores data in *market files* while the Multi-Period-Daily process stores files in the *daily file* [type of dataset](https://github.com/Superalgos/Platform/wiki/Outputs#types-of-datasets). This is a common occurence in most indicators. The reason is that this is the desired behavior so that data may be consumed efficiently both in the lower and higher frequency time periods.
 

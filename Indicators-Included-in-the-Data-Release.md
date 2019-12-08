@@ -2,11 +2,11 @@
 
 * [Candles](#candles)
 * [Bollinger Bands (BB)](#bollinger-bands-bb)
-* [Percentage Bandwidthb (%B)](#percentage-bandwidth-b)
+* [Percentage Bandwidth (%B)](#percentage-bandwidth-b)
 * [Bollinger Channels (BC)](#bollinger-channels-bc)
 * [Bollinger SubChannels (BSC)](#bollinger-subchannels-bsc)
 
-The following indicators are those readily available as soon as you fire up the app, as the corresponding datasets are included in the data release.
+The following indicators are those readily available as soon as you fire up the platform, as the corresponding datasets are included in the data release.
 
 ## Candles
 
