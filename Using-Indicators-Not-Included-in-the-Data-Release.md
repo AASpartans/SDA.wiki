@@ -8,7 +8,7 @@ If you have plenty of disk space and a machine with plenty of processing power a
 
 > **NOTE:** The setup process described below is a temporary solution to the early stage limitations that characterize an alpha stage product. We expect the experience to improve significantly in upcoming releases. That said, rest assured that—while the setup guide may seem long—it is actually quite easy to follow and takes only 3 minutes to execute.
 
-Let's say you wish to set yourself up to use the standard setting of the MACD indicator, that is, the (12, 26, 9) setting. This is what you need to do:
+**Let's say you wish to set yourself up to use the standard setting of the MACD indicator, that is, the (12, 26, 9) setting. This is what you need to do:**
 
 ## 1. Run the MACD Bot Instance to Produce the Datasets
 

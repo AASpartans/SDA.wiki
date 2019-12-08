@@ -1,3 +1,13 @@
+## Topics
+
+* [Introduction](#introduction)
+* [Records definition](#records-definition)
+* [Dataset definition](#dataset-definition)
+* [Calculations procedure](#calculations-procedure)
+* [Data building procedure](#data-building-procedure)
+
+## Introduction
+
 Now that we have covered every element of processes definitions, let's go back to the top level structure and do the same with the branch of *products definitions*.
 
 We will take a look into Paula's Bollinger Standard Channels product and explore the three main definitions required: *records definition*, *dataset definitions*, *calculation procedures* and *data building procedure*.

@@ -2,13 +2,13 @@ Dynamically rendering all the visual features we use on the platform tends to pu
 
 If you experience such symptoms, there are several workarounds you may implement to mitigate them:
 
-**1. Display less data on the Charts**
+## Display Less Data on the Charts
 
 If you are zooming out too far in the horizontal time scale with too many candles on the screen, try zooming-in a bit or changing time periods so that candle density decreases.
 
 You may also want to switch off the layers you may not be using. Remember, every piece of graphical information you see on screen represents data your system is reading from your disk and processing to display in a visual environment.
 
-**2. Close Unused Hierarchies**
+## Close Unused Hierarchies
 
 The physics that govern elements in the Designer help the hierarchical structure of information to self-organize. This comes at a cost in terms of processing power.
 
@@ -22,7 +22,7 @@ Make sure the two exiting team hierarchies are closed:
 
 You may also want to close any of the branches in your trading system that you may not be using.
 
-**4. Freeze the elements you need to remain visible**
+## Freeze the Elements You Need to Remain Visible
 
 | Definition | Freeze |
 | :---: | :---: |

@@ -1,3 +1,15 @@
+## Topics
+
+* [Introduction](#introduction)
+* [Add team and indicator](#add-team-and-indicator)
+* [Multi-period-market process definition](#multi-period-market-process-definition)
+* [Multi-period-daily process definition](#multi-period-daily-process-definition)
+* [Product definition](#product-definition)
+* [Network setup](#network-setup)
+* [Debugging](#debugging)
+
+## Introduction
+
 We will go through the process required to set up a new indicator bot from scratch, using the Simple Moving Average (SMA) indicator that ships with the platform as example.
 
 The indicator's *Popular* product calculates the SMA on 20, 50, 100 and 200 periods, using Olivia's candles as input, storing two datasets of market and daily files.

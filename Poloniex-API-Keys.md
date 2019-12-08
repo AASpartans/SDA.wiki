@@ -16,6 +16,6 @@ Once you create your key, the system will present it as follows...
 
 [![image](https://user-images.githubusercontent.com/13994516/63279980-45a23d00-c2aa-11e9-8740-8783b62c1ce8.png)](https://user-images.githubusercontent.com/13994516/63279980-45a23d00-c2aa-11e9-8740-8783b62c1ce8.png)
 
-**Make sure you DO NOT enable withdrawals nor IP access restrictions.**
+**Make sure you DO NOT enable withdrawals. You may enable IP access restrictions if you have a fixed IP address.**
 
 Copy the *secret* to use it in the Superalgos Platform. Once you leave this screen, recovering your secret requires an email validation process.
